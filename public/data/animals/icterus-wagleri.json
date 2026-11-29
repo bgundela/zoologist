@@ -1,0 +1,144 @@
+{
+  "id": "icterus-wagleri",
+  "commonName": "Black-vented Oriole",
+  "scientificName": "Icterus wagleri",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Passeriformes",
+    "family": "Icteridae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#787838",
+    "tokens": {
+      "wash": "#fafaf7",
+      "soft": "#efefe7",
+      "line": "#d9d9c7",
+      "ink": "#16160a",
+      "muted": "#3c3c1c",
+      "deep": "#353519",
+      "on-deep": "#f2f2eb"
+    },
+    "accentDark": "#b5b592",
+    "dark": {
+      "wash": "#0c0c06",
+      "soft": "#1a1a0c",
+      "line": "#42421f",
+      "ink": "#f4f4ef",
+      "muted": "#d7d7c3",
+      "deep": "#2a2a14",
+      "on-deep": "#f4f4ef"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.04,
+      "max": 0.04
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The black-vented oriole feeds on insects, other arthropods, fruit, and nectar.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Mexico",
+      "Guatemala",
+      "Honduras",
+      "United States",
+      "Nicaragua",
+      "El Salvador",
+      "Norway",
+      "Antigua & Barbuda"
+    ],
+    "countries": [
+      "MX",
+      "GT",
+      "HN",
+      "US",
+      "NI",
+      "SV",
+      "NO",
+      "AG"
+    ],
+    "rangeMapUrl": "/img/icterus-wagleri-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Their wing is mostly black with orange-yellow lesser and median coverts that show as an epaulet on the closed wing.",
+      "source": "https://en.wikipedia.org/wiki/Black-vented_oriole?oldid=1360010581"
+    },
+    {
+      "text": "The black-vented oriole feeds on insects, other arthropods, fruit, and nectar.",
+      "source": "https://en.wikipedia.org/wiki/Black-vented_oriole?oldid=1360010581"
+    },
+    {
+      "text": "Its nest is a shallow \"hammock\" woven from plant fibers and typically hung from a tree branch but sometimes from the underside of a palm or banana leaf.",
+      "source": "https://en.wikipedia.org/wiki/Black-vented_oriole?oldid=1360010581"
+    },
+    {
+      "text": "The black-vented oriole (Icterus wagleri) is a species of bird in the family Icteridae, the oropendolas, New World orioles, and New World blackbirds..",
+      "source": "https://en.wikipedia.org/wiki/Black-vented_oriole?oldid=1360010581"
+    }
+  ],
+  "summary": [
+    "The black-vented oriole (Icterus wagleri) is a species of bird in the family Icteridae, the oropendolas, New World orioles, and New World blackbirds.. It is found in El Salvador, Guatemala, Honduras, Mexico, and Nicaragua and has reached the United States as a vagrant.",
+    "The black-vented oriole was formally described in 1857 with the binomial Icterus wagleri, which it has retained ever since."
+  ],
+  "image": {
+    "src": "/img/icterus-wagleri-1200.webp",
+    "srcset": [
+      "/img/icterus-wagleri-600.webp 600w",
+      "/img/icterus-wagleri-1200.webp 1200w"
+    ],
+    "alt": "Black-vented Oriole (Icterus wagleri); species reference photograph",
+    "credit": "(c) John Rosford, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/202246084",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Black-vented_oriole?oldid=1360010581"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1590005"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/9317"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/5229879"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-11-29"
+}
