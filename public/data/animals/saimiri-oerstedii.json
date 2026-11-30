@@ -1,0 +1,133 @@
+{
+  "id": "saimiri-oerstedii",
+  "commonName": "Central American Squirrel Monkey",
+  "scientificName": "Saimiri oerstedii",
+  "taxonomy": {
+    "class": "Mammalia",
+    "order": "Primates",
+    "family": "Cebidae"
+  },
+  "category": "Mammal",
+  "conservationStatus": {
+    "code": "NE",
+    "label": "Not evaluated"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": null,
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The Central American squirrel monkey is omnivorous.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": "Trees",
+    "livesInNote": "Arboreal species"
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Costa Rica",
+      "Panama",
+      "French Guiana",
+      "United States"
+    ],
+    "countries": [
+      "CR",
+      "PA",
+      "GF",
+      "US"
+    ],
+    "rangeMapUrl": "/img/saimiri-oerstedii-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Although South American species of squirrel monkeys often travel with and feed together with capuchin monkeys, the Central American squirrel monkey only rarely associates with the white-headed capuchin.",
+      "source": "https://en.wikipedia.org/wiki/Central_American_squirrel_monkey?oldid=1383153566"
+    },
+    {
+      "text": "It has four main calls, which have been described as a \"smooth chuck\", a \"bent mask chuck\", a \"peep\" and a \"twitter\".",
+      "source": "https://en.wikipedia.org/wiki/Central_American_squirrel_monkey?oldid=1383153566"
+    },
+    {
+      "text": "The Central American squirrel monkey (Saimiri oerstedii), also known as the red-backed squirrel monkey, is a squirrel monkey species from the Pacific coast of Costa Rica and Panama.",
+      "source": "https://en.wikipedia.org/wiki/Central_American_squirrel_monkey?oldid=1383153566"
+    },
+    {
+      "text": "It is a small monkey with an orange back and a distinctive white and black facial mask.",
+      "source": "https://en.wikipedia.org/wiki/Central_American_squirrel_monkey?oldid=1383153566"
+    }
+  ],
+  "summary": [
+    "The Central American squirrel monkey (Saimiri oerstedii), also known as the red-backed squirrel monkey, is a squirrel monkey species from the Pacific coast of Costa Rica and Panama. It is restricted to the northwestern tip of Panama near the border with Costa Rica, and the central and southern Pacific coast of Costa Rica, primarily in Manuel Antonio and Corcovado National Parks.",
+    "It is a small monkey with an orange back and a distinctive white and black facial mask.  It has an omnivorous diet, eating fruits, other plant materials, invertebrates and some small vertebrates. In turn, it has a number of predators, including raptors, cats and snakes. It lives in large groups that typically contain between 20 and 75 monkeys. It has one of the most egalitarian social structures of all monkeys. Females do not form dominance hierarchies, and males do so only at breeding season. Females become sexually mature at 2+1⁄2 years, and males at 4 to 5 years.  Sexually mature females leave the natal group, but males can remain with their natal group their entire life. The Central American squirrel monkey can live for more than 15 years."
+  ],
+  "image": {
+    "src": "/img/saimiri-oerstedii-1200.webp",
+    "srcset": [
+      "/img/saimiri-oerstedii-600.webp 600w",
+      "/img/saimiri-oerstedii-1200.webp 1200w"
+    ],
+    "alt": "Central American Squirrel Monkey (Saimiri oerstedii); species reference photograph",
+    "credit": "(c) Daniel Ghyselinck, some rights reserved (CC BY), uploaded by Daniel Ghyselinck",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/621527003",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Central_American_squirrel_monkey?oldid=1383153566"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1150922"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/43425"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2436664"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-11-30"
+}
