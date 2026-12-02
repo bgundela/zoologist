@@ -1,0 +1,174 @@
+{
+  "id": "geokichla-citrina",
+  "commonName": "Orange-headed Thrush",
+  "scientificName": "Geokichla citrina",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Passeriformes",
+    "family": "Turdidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.053,
+      "max": 0.053
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The orange-headed thrush is omnivorous, eating a wide range of insects, earthworms and fruit.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "India",
+      "Thailand",
+      "Bangladesh",
+      "Malaysia",
+      "China",
+      "Nepal",
+      "Sri Lanka",
+      "Hong Kong SAR China",
+      "Singapore",
+      "Cambodia",
+      "Taiwan",
+      "Bhutan",
+      "Vietnam",
+      "Macao SAR China",
+      "Pakistan",
+      "Myanmar (Burma)",
+      "Indonesia",
+      "Laos",
+      "South Korea",
+      "Netherlands",
+      "United States",
+      "United Kingdom",
+      "Unknown Region"
+    ],
+    "countries": [
+      "IN",
+      "TH",
+      "BD",
+      "MY",
+      "CN",
+      "NP",
+      "LK",
+      "HK",
+      "SG",
+      "KH",
+      "TW",
+      "BT",
+      "VN",
+      "MO",
+      "PK",
+      "MM",
+      "ID",
+      "LA",
+      "KR",
+      "NL",
+      "US",
+      "GB",
+      "ZZ"
+    ],
+    "rangeMapUrl": "/img/geokichla-citrina-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "The female resembles the male but has browner or more olive upperparts and warm brown wings, but some old females are almost identical to the male.",
+      "source": "https://en.wikipedia.org/wiki/Orange-headed_thrush?oldid=1363021582"
+    },
+    {
+      "text": "Calls of the orange-headed thrush include a soft chuk or tchuk, a screeching teer-teer-teer, and a thin tsee or dzef given in flight.",
+      "source": "https://en.wikipedia.org/wiki/Orange-headed_thrush?oldid=1363021582"
+    },
+    {
+      "text": "The nest, built by both sexes, is a wide but shallow cup of twigs, bracken and rootlets lined with softer plant material like leaves, moss and conifer needles.",
+      "source": "https://en.wikipedia.org/wiki/Orange-headed_thrush?oldid=1363021582"
+    },
+    {
+      "text": "This species is a host of the pied cuckoo, Clamator jacobinus, a brood parasite which lay a single egg in the nest.",
+      "source": "https://en.wikipedia.org/wiki/Orange-headed_thrush?oldid=1363021582"
+    }
+  ],
+  "summary": [
+    "It is common in well-wooded areas of the Indian subcontinent and Southeast Asia.  Most populations are resident. The species shows a preference for shady damp areas, and like many Geokichla and Zoothera thrushes, can be quite secretive.",
+    "The orange-headed thrush is omnivorous, eating a wide range of insects, earthworms and fruit. It nests in trees but does not form flocks."
+  ],
+  "image": {
+    "src": "/img/geokichla-citrina-1200.webp",
+    "srcset": [
+      "/img/geokichla-citrina-600.webp 600w",
+      "/img/geokichla-citrina-1200.webp 1200w"
+    ],
+    "alt": "Orange-headed Thrush (Geokichla citrina); species reference photograph",
+    "credit": "no rights reserved",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/722599759",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Orange-headed_thrush?oldid=1363021582"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q26833749"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/201215"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/6100882"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-02"
+}

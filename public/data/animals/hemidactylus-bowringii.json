@@ -1,0 +1,152 @@
+{
+  "id": "hemidactylus-bowringii",
+  "commonName": "Oriental House Gecko",
+  "scientificName": "Hemidactylus bowringii",
+  "taxonomy": {
+    "class": "Squamata",
+    "order": "Not well documented",
+    "family": "Gekkonidae"
+  },
+  "category": "Reptile",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.00246,
+      "max": 0.00246
+    },
+    "lengthCm": {
+      "min": 4.800000000000001,
+      "max": 4.800000000000001,
+      "note": "Reported length; see source"
+    },
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": null,
+    "dietNote": "",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Hong Kong SAR China",
+      "Taiwan",
+      "China",
+      "Myanmar (Burma)",
+      "Macao SAR China",
+      "India",
+      "Japan",
+      "Congo - Kinshasa",
+      "Nepal",
+      "Vietnam"
+    ],
+    "countries": [
+      "HK",
+      "TW",
+      "CN",
+      "MM",
+      "MO",
+      "IN",
+      "JP",
+      "CD",
+      "NP",
+      "VN"
+    ],
+    "rangeMapUrl": "/img/hemidactylus-bowringii-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Clutch size is 2–3 eggs, which hatch after 30 days of incubation.",
+      "source": "https://en.wikipedia.org/wiki/Oriental_leaf-toed_gecko?oldid=1354925013"
+    },
+    {
+      "text": "The Oriental leaf-toed gecko (Hemidactylus bowringii), also known commonly as the Asian smooth gecko, Bowring's gecko, Bowring's smooth gecko, and the Sikkimese dark-spotted gecko, is a species of lizard in the family Gekkonidae.",
+      "source": "https://en.wikipedia.org/wiki/Oriental_leaf-toed_gecko?oldid=1354925013"
+    },
+    {
+      "text": "Hemidactylus bowringii is found in East Asia, including Bhutan, Nepal, southern China, Taiwan, Hong Kong, Vietnam (Ha Noi; Hon Thom Island), and Japan (Ryukyu Islands = Okinawa).",
+      "source": "https://en.wikipedia.org/wiki/Oriental_leaf-toed_gecko?oldid=1354925013"
+    },
+    {
+      "text": "The preferred natural habitat of H. bowringii is forest, at altitudes from sea level to 1,250 m (4,100 ft), but it has also been found in plantations and around man-made structures in urban areas.",
+      "source": "https://en.wikipedia.org/wiki/Oriental_leaf-toed_gecko?oldid=1354925013"
+    }
+  ],
+  "summary": [
+    "The Oriental leaf-toed gecko (Hemidactylus bowringii), also known commonly as the Asian smooth gecko, Bowring's gecko, Bowring's smooth gecko, and the Sikkimese dark-spotted gecko, is a species of lizard in the family Gekkonidae. The species is native to East Asia.",
+    "The specific name, bowringii, is in honor of either John Charles Bowring, who was a British amateur naturalist and businessman in Hong Kong, or his father John Bowring, who was a British diplomat and a governor of Hong Kong."
+  ],
+  "image": {
+    "src": "/img/hemidactylus-bowringii-1200.webp",
+    "srcset": [
+      "/img/hemidactylus-bowringii-600.webp 600w",
+      "/img/hemidactylus-bowringii-1200.webp 1200w"
+    ],
+    "alt": "Oriental House Gecko (Hemidactylus bowringii); species reference photograph",
+    "credit": "(c) Sterling Sheehy, some rights reserved (CC BY), uploaded by Sterling Sheehy",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/303206",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Oriental_leaf-toed_gecko?oldid=1354925013"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1037324"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/68344"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/5959892"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-02"
+}

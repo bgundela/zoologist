@@ -1,0 +1,161 @@
+{
+  "id": "python-bivittatus",
+  "commonName": "Burmese Python",
+  "scientificName": "Python bivittatus",
+  "taxonomy": {
+    "class": "Squamata",
+    "order": "Not well documented",
+    "family": "Pythonidae"
+  },
+  "category": "Reptile",
+  "conservationStatus": {
+    "code": "VU",
+    "label": "Vulnerable"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": null,
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Like all snakes, the Burmese python is carnivorous.",
+    "activity": "Nocturnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "United States",
+      "Hong Kong SAR China",
+      "China",
+      "Thailand",
+      "India",
+      "Taiwan",
+      "Nepal",
+      "Vietnam",
+      "Bangladesh",
+      "Indonesia",
+      "Myanmar (Burma)",
+      "Cambodia",
+      "Bhutan",
+      "St. Barthélemy",
+      "Macao SAR China",
+      "Mongolia",
+      "Nigeria",
+      "South Africa"
+    ],
+    "countries": [
+      "US",
+      "HK",
+      "CN",
+      "TH",
+      "IN",
+      "TW",
+      "NP",
+      "VN",
+      "BD",
+      "ID",
+      "MM",
+      "KH",
+      "BT",
+      "BL",
+      "MO",
+      "MN",
+      "NG",
+      "ZA"
+    ],
+    "rangeMapUrl": "/img/python-bivittatus-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Understanding the preferred habitat of the species is needed to narrow down the python hunt.",
+      "source": "https://en.wikipedia.org/wiki/Burmese_python?oldid=1389072977"
+    },
+    {
+      "text": "Unlike their native South Asian counterparts who spend long periods fasting due to seasonal variation in prey availability, pythons in Florida feed year-round due to the constant availability of food.",
+      "source": "https://en.wikipedia.org/wiki/Burmese_python?oldid=1389072977"
+    },
+    {
+      "text": "It was more than 5.2 m (17 ft) long, weighed 64 kg (140 lb), and contained 73 developing eggs.",
+      "source": "https://en.wikipedia.org/wiki/Burmese_python?oldid=1389072977"
+    },
+    {
+      "text": "In December 2021, a Burmese python was captured in Florida that weighed 98 kg (215 lb) and had a length of 5.5 m (18 ft); it contained a record 122 developing eggs.",
+      "source": "https://en.wikipedia.org/wiki/Burmese_python?oldid=1389072977"
+    }
+  ],
+  "summary": [
+    "The Burmese python (Python bivittatus) is one of the largest species of snakes. It is native to a large area of Southeast Asia and is listed as Vulnerable on the IUCN Red List. Until 2009, it was considered a subspecies of the Indian python, but is now recognized as a distinct species. It is an invasive species in Florida as a result of the pet trade.",
+    "The Burmese python is a dark-colored non-venomous snake with many brown blotches bordered by black down the back."
+  ],
+  "image": {
+    "src": "/img/python-bivittatus-1200.webp",
+    "srcset": [
+      "/img/python-bivittatus-600.webp 600w",
+      "/img/python-bivittatus-1200.webp 1200w"
+    ],
+    "alt": "Burmese Python (Python bivittatus); species reference photograph",
+    "credit": "(c) Adam Cushen, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/194433891",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Burmese_python?oldid=1389072977"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2716137"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/238252"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/4820533"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-02"
+}
