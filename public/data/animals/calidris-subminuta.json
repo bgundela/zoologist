@@ -1,0 +1,234 @@
+{
+  "id": "calidris-subminuta",
+  "commonName": "Long-toed Stint",
+  "scientificName": "Calidris subminuta",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Charadriiformes",
+    "family": "Scolopacidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.029,
+      "max": 0.032
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "It feeds on molluscs, crustaceans, amphibians, insects, other invertebrates and seeds.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Taiwan",
+      "Thailand",
+      "Australia",
+      "China",
+      "Japan",
+      "India",
+      "Philippines",
+      "Malaysia",
+      "Hong Kong SAR China",
+      "Russia",
+      "South Korea",
+      "Indonesia",
+      "United States",
+      "Netherlands",
+      "Mongolia",
+      "Cambodia",
+      "Vietnam",
+      "United Kingdom",
+      "Singapore",
+      "Sri Lanka",
+      "Palau",
+      "Timor-Leste",
+      "Oman",
+      "Brunei",
+      "Myanmar (Burma)",
+      "United Arab Emirates",
+      "Sweden",
+      "New Zealand",
+      "Northern Mariana Islands",
+      "British Indian Ocean Territory",
+      "Guam",
+      "Germany",
+      "Laos",
+      "Cocos (Keeling) Islands",
+      "Finland",
+      "France",
+      "Macao SAR China",
+      "Bangladesh",
+      "Kenya",
+      "Israel",
+      "Micronesia",
+      "Ireland",
+      "Kazakhstan",
+      "Papua New Guinea",
+      "Afghanistan",
+      "Christmas Island",
+      "Djibouti",
+      "Madagascar",
+      "Nigeria",
+      "Norway",
+      "Seychelles",
+      "Uganda",
+      "Uzbekistan"
+    ],
+    "countries": [
+      "TW",
+      "TH",
+      "AU",
+      "CN",
+      "JP",
+      "IN",
+      "PH",
+      "MY",
+      "HK",
+      "RU",
+      "KR",
+      "ID",
+      "US",
+      "NL",
+      "MN",
+      "KH",
+      "VN",
+      "GB",
+      "SG",
+      "LK",
+      "PW",
+      "TL",
+      "OM",
+      "BN",
+      "MM",
+      "AE",
+      "SE",
+      "NZ",
+      "MP",
+      "IO",
+      "GU",
+      "DE",
+      "LA",
+      "CC",
+      "FI",
+      "FR",
+      "MO",
+      "BD",
+      "KE",
+      "IL",
+      "FM",
+      "IE",
+      "KZ",
+      "PG",
+      "AF",
+      "CX",
+      "DJ",
+      "MG",
+      "NG",
+      "NO",
+      "SC",
+      "UG",
+      "UZ"
+    ],
+    "rangeMapUrl": "/img/calidris-subminuta-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Breeding adults are a rich brown with darker feather centres above and white underneath.",
+      "source": "https://en.wikipedia.org/wiki/Long-toed_stint?oldid=1370761437"
+    },
+    {
+      "text": "Little is known of the breeding habits of this species, although it nests on the ground, and the male has a display flight.",
+      "source": "https://en.wikipedia.org/wiki/Long-toed_stint?oldid=1370761437"
+    },
+    {
+      "text": "The upper parts are brown with the centres of the feathers darker brown.",
+      "source": "https://en.wikipedia.org/wiki/Long-toed_stint?oldid=1370761437"
+    },
+    {
+      "text": "This bird has a distinctive stance and its flight call distinguishes it from other sandpipers.",
+      "source": "https://en.wikipedia.org/wiki/Long-toed_stint?oldid=1370761437"
+    }
+  ],
+  "summary": [
+    "The long-toed stint (Calidris subminuta) is a small wader. The genus name is from Ancient Greek kalidris or skalidris, a term used by Aristotle for some grey-coloured waterside birds. The specific subminuta is from Latin sub, \"near to\" and minuta, \"small\" from its similarity to the little stint, Calidris minuta.",
+    "Within the genus Calidris the long-toed stint is most closely related to Temminck's stint (Calidris temminckii)."
+  ],
+  "image": {
+    "src": "/img/calidris-subminuta-1200.webp",
+    "srcset": [
+      "/img/calidris-subminuta-600.webp 600w",
+      "/img/calidris-subminuta-1200.webp 1200w"
+    ],
+    "alt": "Long-toed Stint (Calidris subminuta); species reference photograph",
+    "credit": "(c) Jason Alexander, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/620817125",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Long-toed_stint?oldid=1370761437"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q845969"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/3848"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2481750"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-04"
+}

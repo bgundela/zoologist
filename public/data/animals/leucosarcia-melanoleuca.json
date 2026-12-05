@@ -1,0 +1,134 @@
+{
+  "id": "leucosarcia-melanoleuca",
+  "commonName": "Wonga Pigeon",
+  "scientificName": "Leucosarcia melanoleuca",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Columbiformes",
+    "family": "Columbidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.429,
+      "max": 0.429
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Their diet consists of fruit, berries, seeds from native forest trees and the odd insect.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Australia",
+      "United States",
+      "Japan"
+    ],
+    "countries": [
+      "AU",
+      "US",
+      "JP"
+    ],
+    "rangeMapUrl": "/img/leucosarcia-melanoleuca-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "The wonga pigeon is a large, plump pigeon that has a short neck, broad wings, and a long tail.",
+      "source": "https://en.wikipedia.org/wiki/Wonga_pigeon?oldid=1389582717"
+    },
+    {
+      "text": "They are very elusive birds, more often being heard but not seen, producing explosive wing claps when disturbed.",
+      "source": "https://en.wikipedia.org/wiki/Wonga_pigeon?oldid=1389582717"
+    },
+    {
+      "text": "The call of the wonga pigeon is a loud, high-pitched 'coo' repeated over long periods of time for a number of seconds.",
+      "source": "https://en.wikipedia.org/wiki/Wonga_pigeon?oldid=1389582717"
+    },
+    {
+      "text": "It builds a twig platform nest with a diameter of about 30 centimetres (12 in), from about 3 to 20 metres (10 to 66 ft) above the ground, defended by breeding pairs.",
+      "source": "https://en.wikipedia.org/wiki/Wonga_pigeon?oldid=1389582717"
+    }
+  ],
+  "summary": [
+    "The wonga pigeon or wonga wonga (Leucosarcia melanoleuca) is a pigeon that inhabits areas in eastern Australia with its range being from Central Queensland to Gippsland, eastern Victoria, Australia.",
+    "Previously they could be found as far north as Cairns and as far south as the Dandenongs, but due to land clearance, shootings in the 1940s for crop protection, and fox predation, they are rarely seen in these areas, but their populations have improved."
+  ],
+  "image": {
+    "src": "/img/leucosarcia-melanoleuca-1200.webp",
+    "srcset": [
+      "/img/leucosarcia-melanoleuca-600.webp 600w",
+      "/img/leucosarcia-melanoleuca-1200.webp 1200w"
+    ],
+    "alt": "Wonga Pigeon (Leucosarcia melanoleuca); species reference photograph",
+    "credit": "no rights reserved",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/216230044",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Wonga_pigeon?oldid=1389582717"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q221071"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/3677"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2495910"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-05"
+}

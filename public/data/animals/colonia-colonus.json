@@ -1,0 +1,164 @@
+{
+  "id": "colonia-colonus",
+  "commonName": "Long-tailed Tyrant",
+  "scientificName": "Colonia colonus",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Passeriformes",
+    "family": "Tyrannidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#567a90",
+    "tokens": {
+      "wash": "#f8fafb",
+      "soft": "#ebeff2",
+      "line": "#d0dae0",
+      "ink": "#0f161a",
+      "muted": "#2b3d48",
+      "deep": "#26363f",
+      "on-deep": "#eef2f4"
+    },
+    "accentDark": "#a2b6c2",
+    "dark": {
+      "wash": "#090c0e",
+      "soft": "#131b20",
+      "line": "#2f434f",
+      "ink": "#f1f4f6",
+      "muted": "#ccd7de",
+      "deep": "#1e2b32",
+      "on-deep": "#f1f4f6"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.0167,
+      "max": 0.0167
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The long-tailed tyrant feeds on insects, and in some areas such as Costa Rica specializes in stingless bees.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Brazil",
+      "Costa Rica",
+      "Colombia",
+      "Peru",
+      "Panama",
+      "Ecuador",
+      "Argentina",
+      "Suriname",
+      "Venezuela",
+      "Paraguay",
+      "Bolivia",
+      "Honduras",
+      "Guyana",
+      "French Guiana",
+      "Nicaragua",
+      "Greece",
+      "Russia",
+      "Ukraine"
+    ],
+    "countries": [
+      "BR",
+      "CR",
+      "CO",
+      "PE",
+      "PA",
+      "EC",
+      "AR",
+      "SR",
+      "VE",
+      "PY",
+      "BO",
+      "HN",
+      "GY",
+      "GF",
+      "NI",
+      "GR",
+      "RU",
+      "UA"
+    ],
+    "rangeMapUrl": "/img/colonia-colonus-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Male long-tailed tyrants are 23 to 28 cm (9.1 to 11 in) and females 18 to 22 cm (7.1 to 8.7 in) long; these measurements do not include the elongated central tail feathers.",
+      "source": "https://en.wikipedia.org/wiki/Long-tailed_tyrant?oldid=1358721842"
+    },
+    {
+      "text": "The long-tailed tyrant feeds on insects, and in some areas such as Costa Rica specializes in stingless bees.",
+      "source": "https://en.wikipedia.org/wiki/Long-tailed_tyrant?oldid=1358721842"
+    },
+    {
+      "text": "Pairs defend a territory around the nest/feeding tree, especially against intrusion by other cavity-nesting species.",
+      "source": "https://en.wikipedia.org/wiki/Long-tailed_tyrant?oldid=1358721842"
+    },
+    {
+      "text": "The long-tailed tyrant (Colonia colonus) is a species of bird in the family Tyrannidae, the tyrant flycatchers.",
+      "source": "https://en.wikipedia.org/wiki/Long-tailed_tyrant?oldid=1358721842"
+    }
+  ],
+  "summary": [
+    "The long-tailed tyrant (Colonia colonus) is a species of bird in the family Tyrannidae, the tyrant flycatchers. It is found in Central America from Honduras to Panama and in  every mainland South American country except Chile and Uruguay.",
+    "The long-tailed tyrant was originally described as Muscicapa colonus, erroneously including it in the Old World flycatcher family."
+  ],
+  "image": {
+    "src": "/img/colonia-colonus-1200.webp",
+    "srcset": [
+      "/img/colonia-colonus-600.webp 600w",
+      "/img/colonia-colonus-1200.webp 1200w"
+    ],
+    "alt": "Long-tailed Tyrant (Colonia colonus); species reference photograph",
+    "credit": "(c) Arthur Bruck, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/420604590",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Long-tailed_tyrant?oldid=1358721842"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1048555"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/16909"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/5229809"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-04"
+}

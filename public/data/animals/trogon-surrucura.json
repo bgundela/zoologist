@@ -1,0 +1,138 @@
+{
+  "id": "trogon-surrucura",
+  "commonName": "Surucua Trogon",
+  "scientificName": "Trogon surrucura",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Trogoniformes",
+    "family": "Trogonidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.067,
+      "max": 0.067
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The Surucua trogon's diet includes a wide variety of insects, both adults and larva, and also fruits and occasionally flowers.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Brazil",
+      "Argentina",
+      "Paraguay",
+      "Uruguay",
+      "Bolivia"
+    ],
+    "countries": [
+      "BR",
+      "AR",
+      "PY",
+      "UY",
+      "BO"
+    ],
+    "rangeMapUrl": "/img/trogon-surrucura-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "The folded wing has fine vermiculation that looks gray at a distance.",
+      "source": "https://en.wikipedia.org/wiki/Surucua_trogon?oldid=1192689645"
+    },
+    {
+      "text": "The nest is a cavity in a decayed tree or an arboreal termite nest.",
+      "source": "https://en.wikipedia.org/wiki/Surucua_trogon?oldid=1192689645"
+    },
+    {
+      "text": "The Surucua trogon (Trogon surrucura) is a species of bird in the family Trogonidae, the quetzals and trogons.",
+      "source": "https://en.wikipedia.org/wiki/Surucua_trogon?oldid=1192689645"
+    },
+    {
+      "text": "They inhabit the mid levels of primary and well-developed secondary forest and semideciduous woodland.",
+      "source": "https://en.wikipedia.org/wiki/Surucua_trogon?oldid=1192689645"
+    }
+  ],
+  "summary": [
+    "The Surucua trogon (Trogon surrucura) is a species of bird in the family Trogonidae, the quetzals and trogons. It is found in Argentina, Brazil, Paraguay, and Uruguay.",
+    "The International Ornithological Committee (IOC) and the Clements taxonomy recognize two subspecies of Surucua trogon, the nominate T. s. surrucura and T. s. aurantius. BirdLife International's Handbook of the Birds of the World (HBW) treats these two forms as separate species, the \"southern\" and \"northern\" Surucua trogons respectively."
+  ],
+  "image": {
+    "src": "/img/trogon-surrucura-1200.webp",
+    "srcset": [
+      "/img/trogon-surrucura-600.webp 600w",
+      "/img/trogon-surrucura-1200.webp 1200w"
+    ],
+    "alt": "Surucua Trogon (Trogon surrucura); species reference photograph",
+    "credit": "no rights reserved, uploaded by Ricardo Mitidieri",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/462318706",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Surucua_trogon?oldid=1192689645"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1267847"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/20763"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2496634"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-04"
+}

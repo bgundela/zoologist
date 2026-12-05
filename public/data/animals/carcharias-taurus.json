@@ -1,0 +1,223 @@
+{
+  "id": "carcharias-taurus",
+  "commonName": "Sand Tiger Shark",
+  "scientificName": "Carcharias taurus",
+  "taxonomy": {
+    "class": "Elasmobranchii",
+    "order": "Lamniformes",
+    "family": "Odontaspididae"
+  },
+  "category": "Invertebrate",
+  "conservationStatus": {
+    "code": "CR",
+    "label": "Critically endangered"
+  },
+  "theme": {
+    "accent": "#183838",
+    "tokens": {
+      "wash": "#f6f7f7",
+      "soft": "#e3e7e7",
+      "line": "#bec7c7",
+      "ink": "#040a0a",
+      "muted": "#0c1c1c",
+      "deep": "#0b1919",
+      "on-deep": "#e8ebeb"
+    },
+    "accentDark": "#809292",
+    "dark": {
+      "wash": "#020606",
+      "soft": "#050c0c",
+      "line": "#0d1f1f",
+      "ink": "#edefef",
+      "muted": "#bac3c3",
+      "deep": "#081414",
+      "on-deep": "#edefef"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": null,
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Their diet consists of bony fish, crustaceans, squid, skates and other sharks.",
+    "activity": "Nocturnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Australia",
+      "United States",
+      "Brazil",
+      "South Africa",
+      "Nigeria",
+      "Gabon",
+      "Ghana",
+      "Liberia",
+      "Côte d’Ivoire",
+      "Sierra Leone",
+      "Cameroon",
+      "Guinea",
+      "Mexico",
+      "Congo - Brazzaville",
+      "Guinea-Bissau",
+      "Senegal",
+      "Equatorial Guinea",
+      "Japan",
+      "Angola",
+      "Congo - Kinshasa",
+      "Togo",
+      "Spain",
+      "Argentina",
+      "Benin",
+      "Malta",
+      "Unknown Region",
+      "Grenada",
+      "Mozambique",
+      "United Arab Emirates",
+      "Réunion",
+      "Algeria",
+      "Fiji",
+      "France",
+      "Peru",
+      "Pakistan",
+      "Portugal",
+      "Bahamas",
+      "Canada",
+      "Colombia",
+      "Cuba",
+      "United Kingdom",
+      "Kuwait",
+      "Libya",
+      "Netherlands",
+      "Philippines",
+      "Qatar",
+      "Türkiye",
+      "Taiwan",
+      "Uruguay"
+    ],
+    "countries": [
+      "AU",
+      "US",
+      "BR",
+      "ZA",
+      "NG",
+      "GA",
+      "GH",
+      "LR",
+      "CI",
+      "SL",
+      "CM",
+      "GN",
+      "MX",
+      "CG",
+      "GW",
+      "SN",
+      "GQ",
+      "JP",
+      "AO",
+      "CD",
+      "TG",
+      "ES",
+      "AR",
+      "BJ",
+      "MT",
+      "ZZ",
+      "GD",
+      "MZ",
+      "AE",
+      "RE",
+      "DZ",
+      "FJ",
+      "FR",
+      "PE",
+      "PK",
+      "PT",
+      "BS",
+      "CA",
+      "CO",
+      "CU",
+      "GB",
+      "KW",
+      "LY",
+      "NL",
+      "PH",
+      "QA",
+      "TR",
+      "TW",
+      "UY"
+    ],
+    "rangeMapUrl": "/img/carcharias-taurus-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Shivers (groups) have been observed to hunt large schools of fish.",
+      "source": "https://en.wikipedia.org/wiki/Sand_tiger_shark?oldid=1386610203"
+    },
+    {
+      "text": "The young sharks do not take part in this migration, but they are absent from the normal birth grounds during winter: it is thought that they move deeper into the ocean.",
+      "source": "https://en.wikipedia.org/wiki/Sand_tiger_shark?oldid=1386610203"
+    },
+    {
+      "text": "However, at night they leave the shelter and hunt over the ocean bottom, often ranging far from their shelter.",
+      "source": "https://en.wikipedia.org/wiki/Sand_tiger_shark?oldid=1386610203"
+    },
+    {
+      "text": "The majority of prey items of sand tigers are demersal (i.e. from the sea bottom), suggesting that they hunt extensively on the sea bottom as far out as the continental shelf.",
+      "source": "https://en.wikipedia.org/wiki/Sand_tiger_shark?oldid=1386610203"
+    }
+  ],
+  "summary": [
+    "The sand tiger shark (Carcharias taurus), also commonly known as the spotted ragged-tooth shark in South Africa, grey nurse shark in Australia, or blue-nurse sand tiger in India, is a species of shark that inhabits subtropical and temperate waters worldwide. It inhabits the continental shelf, from sandy shorelines (hence the name sand tiger shark) and submerged reefs to a depth of around 191 m (627 ft). They dwell in the waters of East Asia, Australia, Western and Southern Africa, the Red sea, and the east coasts of North and South America. The sand tiger shark also inhabited the Mediterranean; however, it was last seen there in 2003 and is presumed extirpated. Despite its common names, it is not closely related to either the tiger shark (Galeocerdo cuvier) or the nurse shark (Ginglymostoma cirratum).",
+    "Despite its fearsome appearance and strong swimming ability, it is a relatively placid and slow-moving shark with no confirmed human fatalities. This species has a sharp, pointy head, and a bulky body. The sand tiger's length can reach 3.2 m (10.5 ft) but is normally 2.2–2.5 m in length. They are grey with reddish-brown spots on their backs. Shivers (groups) have been observed to hunt large schools of fish. Their diet consists of bony fish, crustaceans, squid, skates and other sharks. Unlike other sharks, the sand tiger can gulp air from the surface, allowing it to be suspended in the water column with minimal effort. During pregnancy, the most developed embryo will feed on its siblings, a reproductive strategy known as intrauterine cannibalism i.e. \"embryophagy\" or, more colorfully, adelphophagy—literally \"eating one's brother\". The sand tiger is categorized as critically endangered on the International Union for Conservation of Nature Red List. It is the most widely kept large shark in public aquariums owing to its tolerance for captivity."
+  ],
+  "image": {
+    "src": "/img/carcharias-taurus-1200.webp",
+    "srcset": [
+      "/img/carcharias-taurus-600.webp 600w",
+      "/img/carcharias-taurus-1200.webp 1200w"
+    ],
+    "alt": "Sand Tiger Shark (Carcharias taurus); species reference photograph",
+    "credit": "(c) Ventus55, some rights reserved (CC BY-SA)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/597220264",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Sand_tiger_shark?oldid=1386610203"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q625161"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/96768"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2420766"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-05"
+}
