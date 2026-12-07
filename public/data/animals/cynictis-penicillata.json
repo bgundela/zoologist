@@ -1,0 +1,138 @@
+{
+  "id": "cynictis-penicillata",
+  "commonName": "Yellow Mongoose",
+  "scientificName": "Cynictis penicillata",
+  "taxonomy": {
+    "class": "Mammalia",
+    "order": "Carnivora",
+    "family": "Herpestidae"
+  },
+  "category": "Mammal",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.8300000000000001,
+      "max": 0.8300000000000001
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The yellow mongoose is a carnivore, feeding mostly on beetles, termites, grasshoppers, crickets, caterpillars, and ants, but also on rodents, small birds, reptiles, amphibians, carrion, eggs, grass, and seeds.",
+    "activity": "Diurnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "South Africa",
+      "Namibia",
+      "Botswana",
+      "Lesotho",
+      "Tanzania"
+    ],
+    "countries": [
+      "ZA",
+      "NA",
+      "BW",
+      "LS",
+      "TZ"
+    ],
+    "rangeMapUrl": "/img/cynictis-penicillata-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "The yellow mongoose is primarily diurnal, though nocturnal activity has been observed.",
+      "source": "https://en.wikipedia.org/wiki/Yellow_mongoose?oldid=1351399048"
+    },
+    {
+      "text": "The yellow mongoose is a carnivore, feeding mostly on beetles, termites, grasshoppers, crickets, caterpillars, and ants, but also on rodents, small birds, reptiles, amphibians, carrion, eggs, grass, and seeds.",
+      "source": "https://en.wikipedia.org/wiki/Yellow_mongoose?oldid=1351399048"
+    },
+    {
+      "text": "The yellow mongoose's mating season is between July and September, and it gives birth underground between October and December, with no bedding material, in a clean chamber of the burrow system.",
+      "source": "https://en.wikipedia.org/wiki/Yellow_mongoose?oldid=1351399048"
+    },
+    {
+      "text": "The yellow mongoose (Cynictis penicillata), sometimes referred to as the red meerkat, is a member of the mongoose family.",
+      "source": "https://en.wikipedia.org/wiki/Yellow_mongoose?oldid=1351399048"
+    }
+  ],
+  "summary": [
+    "The yellow mongoose (Cynictis penicillata), sometimes referred to as the red meerkat, is a member of the mongoose family. It averages about 0.45 kg (1 lb) in weight and about 510 mm (20 in) in length. It lives in open country, semi-desert scrubland and grasslands in Angola, Botswana, South Africa, Namibia, and Zimbabwe. It is the only species in the genus Cynictis.",
+    "Herpestes penicillatus was the scientific name proposed by Georges Cuvier in 1829 for a mongoose specimen from the Cape."
+  ],
+  "image": {
+    "src": "/img/cynictis-penicillata-1200.webp",
+    "srcset": [
+      "/img/cynictis-penicillata-600.webp 600w",
+      "/img/cynictis-penicillata-1200.webp 1200w"
+    ],
+    "alt": "Yellow Mongoose (Cynictis penicillata); species reference photograph",
+    "credit": "(c) Böhringer Friedrich, some rights reserved (CC BY-SA)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/67439114",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Yellow_mongoose?oldid=1351399048"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q732544"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/41911"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2434174"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-07"
+}
