@@ -1,0 +1,154 @@
+{
+  "id": "sphenomorphus-maculatus",
+  "commonName": "Spotted Forest Skink",
+  "scientificName": "Sphenomorphus maculatus",
+  "taxonomy": {
+    "class": "Squamata",
+    "order": "Not well documented",
+    "family": "Scincidae"
+  },
+  "category": "Reptile",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.0033,
+      "max": 0.0033
+    },
+    "lengthCm": {
+      "min": 5.6000000000000005,
+      "max": 5.6000000000000005,
+      "note": "Reported length; see source"
+    },
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Feeds on small insects and invertebrates.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Thailand",
+      "Myanmar (Burma)",
+      "Vietnam",
+      "India",
+      "Cambodia",
+      "China",
+      "Laos",
+      "Bangladesh",
+      "Bhutan",
+      "Nepal",
+      "Congo - Kinshasa"
+    ],
+    "countries": [
+      "TH",
+      "MM",
+      "VN",
+      "IN",
+      "KH",
+      "CN",
+      "LA",
+      "BD",
+      "BT",
+      "NP",
+      "CD"
+    ],
+    "rangeMapUrl": "/img/sphenomorphus-maculatus-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Terrestrial; nocturnal; inhabits the vicinity of streams and small rivers in lowland and hilly areas.",
+      "source": "https://en.wikipedia.org/wiki/Sphenomorphus_maculatus?oldid=1343009032"
+    },
+    {
+      "text": "Sphenomorphus maculatus, the spotted forest skink, maculated forest skink or stream-side skink is a species of skink found in China, South Asia and Southeast Asia.",
+      "source": "https://en.wikipedia.org/wiki/Sphenomorphus_maculatus?oldid=1343009032"
+    },
+    {
+      "text": "Color: Upper side of the head, body and tail is brown, with smooth scales, and faint darker markings.",
+      "source": "https://en.wikipedia.org/wiki/Sphenomorphus_maculatus?oldid=1343009032"
+    },
+    {
+      "text": "Courtship and mating behavior is strictly ritualized and starts in April–June.",
+      "source": "https://en.wikipedia.org/wiki/Sphenomorphus_maculatus?oldid=1343009032"
+    }
+  ],
+  "summary": [
+    "Sphenomorphus maculatus, the spotted forest skink, maculated forest skink or stream-side skink is a species of skink found in China, South Asia and Southeast Asia.",
+    "Physical Structure: Head tapered and flat. Tail tapered and as long as two times of snout–vent length. Trunk and eyelid covered with scales. Scales on the back towards the tail larger. [1]. "
+  ],
+  "image": {
+    "src": "/img/sphenomorphus-maculatus-1200.webp",
+    "srcset": [
+      "/img/sphenomorphus-maculatus-600.webp 600w",
+      "/img/sphenomorphus-maculatus-1200.webp 1200w"
+    ],
+    "alt": "Spotted Forest Skink (Sphenomorphus maculatus); species reference photograph",
+    "credit": "(c) Matt Berger, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/30156345",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Sphenomorphus_maculatus?oldid=1343009032"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q610744"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/37533"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2464494"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-08"
+}
