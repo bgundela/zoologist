@@ -1,0 +1,203 @@
+{
+  "id": "lithobius-melanops",
+  "commonName": "Garden Lithobius",
+  "scientificName": "Lithobius melanops",
+  "taxonomy": {
+    "class": "Chilopoda",
+    "order": "Lithobiomorpha",
+    "family": "Lithobiidae"
+  },
+  "category": "Invertebrate",
+  "conservationStatus": {
+    "code": "NE",
+    "label": "Not evaluated"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": null,
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Lithobius melanops is a nocturnal opportunistic predator which feeds on various soil-dwelling invertebrates including earthworms, potworms, small millipedes, springtails, spiders and insect larvae.",
+    "activity": "Nocturnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "United Kingdom",
+      "France",
+      "Germany",
+      "Sweden",
+      "Poland",
+      "Norway",
+      "Belgium",
+      "Netherlands",
+      "Portugal",
+      "United States",
+      "Austria",
+      "Finland",
+      "Isle of Man",
+      "Ireland",
+      "Jersey",
+      "Canada",
+      "Russia",
+      "Switzerland",
+      "Spain",
+      "Denmark",
+      "Iceland",
+      "Estonia",
+      "New Zealand",
+      "Bulgaria",
+      "Czechia",
+      "Luxembourg",
+      "St. Helena",
+      "South Africa",
+      "Italy",
+      "Lithuania",
+      "Ukraine",
+      "Australia",
+      "Åland Islands",
+      "Colombia",
+      "Israel",
+      "India",
+      "Mexico",
+      "Romania",
+      "Slovenia"
+    ],
+    "countries": [
+      "GB",
+      "FR",
+      "DE",
+      "SE",
+      "PL",
+      "NO",
+      "BE",
+      "NL",
+      "PT",
+      "US",
+      "AT",
+      "FI",
+      "IM",
+      "IE",
+      "JE",
+      "CA",
+      "RU",
+      "CH",
+      "ES",
+      "DK",
+      "IS",
+      "EE",
+      "NZ",
+      "BG",
+      "CZ",
+      "LU",
+      "SH",
+      "ZA",
+      "IT",
+      "LT",
+      "UA",
+      "AU",
+      "AX",
+      "CO",
+      "IL",
+      "IN",
+      "MX",
+      "RO",
+      "SI"
+    ],
+    "rangeMapUrl": "/img/lithobius-melanops-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Lithobius melanops is a nocturnal opportunistic predator which feeds on various soil-dwelling invertebrates including earthworms, potworms, small millipedes, springtails, spiders and insect larvae.",
+      "source": "https://en.wikipedia.org/wiki/Lithobius_melanops?oldid=1331104021"
+    },
+    {
+      "text": "Lithobius melanops, sometimes called the garden lithobius or European steppe centipede, is a species of Lithobiomorph centipede that occurs in many parts of the world.",
+      "source": "https://en.wikipedia.org/wiki/Lithobius_melanops?oldid=1331104021"
+    },
+    {
+      "text": "Body length of this species ranges from 11 millimeters to 17 millimeters.",
+      "source": "https://en.wikipedia.org/wiki/Lithobius_melanops?oldid=1331104021"
+    },
+    {
+      "text": "In Africa it can be found in Morocco, the Azores, Madeira, Canary islands, Saint Helena and it is also reported from South Africa.",
+      "source": "https://en.wikipedia.org/wiki/Lithobius_melanops?oldid=1331104021"
+    }
+  ],
+  "summary": [
+    "Lithobius melanops, sometimes called the garden lithobius or European steppe centipede, is a species of Lithobiomorph centipede that occurs in many parts of the world.",
+    "Body length of this species ranges from 11 millimeters to 17 millimeters. The animal's body is fusiform and dorsoventrally flattened, its width can range from 1,5 to 2,5 millimeters. This species is usually of pale brown coloration and has darker longitudinal stripe in the middle of the dorsal side. The key distinguishing features of this species are: antennal articles 32–44, ocelli 10-13 (with posterior ocellus being much larger), forcipular teeth 2+2 (rarely 3+3), 3-6 round pores on each hind coxa, backwards projections on tergites 9, 11 and 13 and 15th leg with double claws (one smaller and one larger). Only possession of all of these features can reliably identify specimen as L. melanops."
+  ],
+  "image": {
+    "src": "/img/lithobius-melanops-1200.webp",
+    "srcset": [
+      "/img/lithobius-melanops-600.webp 600w",
+      "/img/lithobius-melanops-1200.webp 1200w"
+    ],
+    "alt": "Garden Lithobius (Lithobius melanops); species reference photograph",
+    "credit": "(c) Gilles San Martin, some rights reserved (CC BY-SA), uploaded by Gilles San Martin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/175452806",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Lithobius_melanops?oldid=1331104021"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6511698"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/407287"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2230166"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-12"
+}

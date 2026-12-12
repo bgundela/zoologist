@@ -1,0 +1,127 @@
+{
+  "id": "setonix-brachyurus",
+  "commonName": "Quokka",
+  "scientificName": "Setonix brachyurus",
+  "taxonomy": {
+    "class": "Mammalia",
+    "order": "Diprotodontia",
+    "family": "Macropodidae"
+  },
+  "category": "Mammal",
+  "conservationStatus": {
+    "code": "VU",
+    "label": "Vulnerable"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": null,
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Like other marsupials in the macropod family (such as kangaroos and wallabies), the quokka is herbivorous and mainly nocturnal.",
+    "activity": "Nocturnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Australia"
+    ],
+    "countries": [
+      "AU"
+    ],
+    "rangeMapUrl": "/img/setonix-brachyurus-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Like other marsupials in the macropod family (such as kangaroos and wallabies), the quokka is herbivorous and mainly nocturnal.",
+      "source": "https://en.wikipedia.org/wiki/Quokka?oldid=1391177089"
+    },
+    {
+      "text": "Quokkas are nocturnal animals; they sleep during the day in Acanthocarpus preissii, using the plants' spikes for protection and hiding.",
+      "source": "https://en.wikipedia.org/wiki/Quokka?oldid=1391177089"
+    },
+    {
+      "text": "In 1696, Dutch explorer Willem de Vlamingh mistook them for giant rats, and renamed the Wadjemup Island 't Eylandt 't Rottenest, which means \"the rat nest island\" in Dutch.",
+      "source": "https://en.wikipedia.org/wiki/Quokka?oldid=1391177089"
+    },
+    {
+      "text": "Rottnest Island visitors are urged to never feed quokkas, in part because eating \"human food\" such as bread can cause dehydration and malnourishment, both of which are detrimental to the quokka's health.",
+      "source": "https://en.wikipedia.org/wiki/Quokka?oldid=1391177089"
+    }
+  ],
+  "summary": [
+    "The quokka (; Setonix brachyurus) is a macropod native to Australia. It is about the size of a domestic cat. It is the only member of the genus Setonix. Like other marsupials in the macropod family (such as kangaroos and wallabies), the quokka is herbivorous and mainly nocturnal.",
+    "The quokka's range is a small area of southwestern Australia. They inhabit some smaller islands off the coast of Western Australia, particularly Rottnest Island just off Perth and Bald Island near Albany. Isolated, scattered populations also exist in forest and coastal heath between Perth and Albany. A small colony inhabits a protected area of Two Peoples Bay Nature Reserve, where they coexist with the critically endangered Gilbert's potoroo."
+  ],
+  "image": {
+    "src": "/img/setonix-brachyurus-1200.webp",
+    "srcset": [
+      "/img/setonix-brachyurus-600.webp 600w",
+      "/img/setonix-brachyurus-1200.webp 1200w"
+    ],
+    "alt": "Quokka (Setonix brachyurus); species reference photograph",
+    "credit": "(c) Philipp Pavelka, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/16496002",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Quokka?oldid=1391177089"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q726151"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/42955"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2440110"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-12"
+}
