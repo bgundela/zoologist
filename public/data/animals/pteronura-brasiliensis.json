@@ -1,0 +1,150 @@
+{
+  "id": "pteronura-brasiliensis",
+  "commonName": "Giant Otter",
+  "scientificName": "Pteronura brasiliensis",
+  "taxonomy": {
+    "class": "Mammalia",
+    "order": "Carnivora",
+    "family": "Mustelidae"
+  },
+  "category": "Mammal",
+  "conservationStatus": {
+    "code": "NE",
+    "label": "Not evaluated"
+  },
+  "theme": {
+    "accent": "#837345",
+    "tokens": {
+      "wash": "#faf9f8",
+      "soft": "#f0eee9",
+      "line": "#dcd8cb",
+      "ink": "#18150c",
+      "muted": "#423a23",
+      "deep": "#3a331e",
+      "on-deep": "#f3f1ec"
+    },
+    "accentDark": "#bbb299",
+    "dark": {
+      "wash": "#0d0c07",
+      "soft": "#1d190f",
+      "line": "#483f26",
+      "ink": "#f5f4f0",
+      "muted": "#dad5c7",
+      "deep": "#2e2818",
+      "on-deep": "#f5f4f0"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 22,
+      "max": 32
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "It feeds mainly on fish, including cichlids, perch, characins (such as piranha), and catfish.",
+    "activity": "Diurnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Brazil",
+      "Peru",
+      "French Guiana",
+      "Ecuador",
+      "Colombia",
+      "Guyana",
+      "Suriname",
+      "Bolivia",
+      "Venezuela",
+      "Argentina",
+      "Paraguay"
+    ],
+    "countries": [
+      "BR",
+      "PE",
+      "GF",
+      "EC",
+      "CO",
+      "GY",
+      "SR",
+      "BO",
+      "VE",
+      "AR",
+      "PY"
+    ],
+    "rangeMapUrl": "/img/pteronura-brasiliensis-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "At the time of Carter and Rosas's writing, vision had not been directly studied, but field observations show the animal primarily hunts by sight; above water, it is able to recognize observers at great distances.",
+      "source": "https://en.wikipedia.org/wiki/Giant_otter?oldid=1391011643"
+    },
+    {
+      "text": "They give birth between August and September, and the young pups emerge for the first time in October and November, which are the months of lowest water when fish concentrations in the dwindling lakes and channels are at their peak.",
+      "source": "https://en.wikipedia.org/wiki/Giant_otter?oldid=1391011643"
+    },
+    {
+      "text": "This sensitivity is matched by a strong protectiveness towards the young.",
+      "source": "https://en.wikipedia.org/wiki/Giant_otter?oldid=1391011643"
+    },
+    {
+      "text": "It feeds mainly on fish, including cichlids, perch, characins (such as piranha), and catfish.",
+      "source": "https://en.wikipedia.org/wiki/Giant_otter?oldid=1391011643"
+    }
+  ],
+  "summary": [
+    "The giant otter or giant river otter (Pteronura brasiliensis) is a South American carnivorous mammal. It is the longest member of the weasel family, Mustelidae, reaching up to 1.8 m (5 ft 11 in). The giant otter is a social species, with family groups typically supporting three to eight members. The groups are centered on a dominant breeding pair and are extremely cohesive and cooperative. Although generally peaceful, the species is territorial and aggression has been observed between groups. The giant otter is diurnal, being active exclusively during daylight hours. It is the noisiest otter species and distinct vocalizations have been documented that indicate alarm, aggression and reassurance.",
+    "The giant otter ranges across north-central South America; it lives mostly in and along the Amazon River and in the Pantanal. Its distribution has been greatly reduced and is now discontinuous. Decades of poaching for its velvety pelt, peaking in the 1950s and 1960s, considerably diminished population numbers. The species was listed as endangered in 1999 and wild population estimates are typically below 5,000. The Guianas are one of the last real strongholds for the species, which also enjoys modest numbers – and significant protection – in the Peruvian Amazonian basin. It is one of the most endangered mammal species in the Neotropics. Habitat degradation and loss is the greatest current threat. They are also rare in captivity; in 2003, only 60 giant otters were being held."
+  ],
+  "image": {
+    "src": "/img/pteronura-brasiliensis-1200.webp",
+    "srcset": [
+      "/img/pteronura-brasiliensis-600.webp 600w",
+      "/img/pteronura-brasiliensis-1200.webp 1200w"
+    ],
+    "alt": "Giant Otter (Pteronura brasiliensis); species reference photograph",
+    "credit": "(c) avocat, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/10663302",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Giant_otter?oldid=1391011643"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q83774"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/41845"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2433681"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-13"
+}
