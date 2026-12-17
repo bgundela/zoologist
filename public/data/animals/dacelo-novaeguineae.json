@@ -1,0 +1,162 @@
+{
+  "id": "dacelo-novaeguineae",
+  "commonName": "Laughing Kookaburra",
+  "scientificName": "Dacelo novaeguineae",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Coraciiformes",
+    "family": "Alcedinidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#547a98",
+    "tokens": {
+      "wash": "#f8fafb",
+      "soft": "#eaeff3",
+      "line": "#cfdae2",
+      "ink": "#0f161b",
+      "muted": "#2a3d4c",
+      "deep": "#253643",
+      "on-deep": "#eef2f5"
+    },
+    "accentDark": "#a1b6c6",
+    "dark": {
+      "wash": "#080c0f",
+      "soft": "#121b21",
+      "line": "#2e4354",
+      "ink": "#f1f4f7",
+      "muted": "#ccd7e0",
+      "deep": "#1d2b35",
+      "on-deep": "#f1f4f7"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.3072,
+      "max": 0.3521
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Its diet includes lizards, insects, worms, snakes, mice and it is known to take goldfish out of garden ponds.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Australia",
+      "New Zealand",
+      "Belgium",
+      "Netherlands",
+      "United States",
+      "Germany",
+      "United Kingdom",
+      "Japan",
+      "Canada",
+      "Denmark",
+      "Spain",
+      "Ghana",
+      "Greenland",
+      "Italy",
+      "Taiwan",
+      "Ukraine",
+      "Unknown Region"
+    ],
+    "countries": [
+      "AU",
+      "NZ",
+      "BE",
+      "NL",
+      "US",
+      "DE",
+      "GB",
+      "JP",
+      "CA",
+      "DK",
+      "ES",
+      "GH",
+      "GL",
+      "IT",
+      "TW",
+      "UA",
+      "ZZ"
+    ],
+    "rangeMapUrl": "/img/dacelo-novaeguineae-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "The upperparts are mostly dark brown but there is a mottled light-blue patch on the wing coverts.",
+      "source": "https://en.wikipedia.org/wiki/Laughing_kookaburra?oldid=1380597995"
+    },
+    {
+      "text": "A breeding pair can be accompanied by up to five fully grown non-breeding offspring from previous years that help the parents defend their territory and raise their young.",
+      "source": "https://en.wikipedia.org/wiki/Laughing_kookaburra?oldid=1380597995"
+    },
+    {
+      "text": "The wings and back are brown with sky blue spots on the shoulders.",
+      "source": "https://en.wikipedia.org/wiki/Laughing_kookaburra?oldid=1380597995"
+    },
+    {
+      "text": "The laughing kookaburra can be distinguished from the similarly sized blue-winged kookaburra by its dark eye, dark eye-stripe, shorter bill and the smaller and duller blue areas on the wing and rump.",
+      "source": "https://en.wikipedia.org/wiki/Laughing_kookaburra?oldid=1380597995"
+    }
+  ],
+  "summary": [
+    "The laughing kookaburra (Dacelo novaeguineae) is a bird in the kingfisher subfamily Halcyoninae. It is a large kingfisher with a whitish head and a brown eye-stripe. The upperparts are mostly dark brown but there is a mottled light-blue patch on the wing coverts. The underparts are cream-white and the tail is barred with rufous and black. The plumage of the male and female birds is similar. The territorial call is a distinctive laugh that is often delivered by several birds at the same time, and is widely used as a stock sound effect in situations that involve a jungle setting.",
+    "The laughing kookaburra is native to eastern mainland Australia, but has also been introduced to parts of New Zealand, Tasmania, and Western Australia. It occupies dry eucalypt forest, woodland, city parks and gardens. This species is sedentary and occupies the same territory throughout the year. It is monogamous, retaining the same partner for life. A breeding pair can be accompanied by up to five fully grown non-breeding offspring from previous years that help the parents defend their territory and raise their young. The laughing kookaburra generally breeds in unlined tree holes or in excavated holes in arboreal termite nests. The usual clutch is three white eggs. The parents and the helpers incubate the eggs and feed the chicks. The youngest of the three nestlings or chicks is often killed by the older siblings. When the chicks fledge they continue to be fed by the group for six to ten weeks until they are able to forage independently."
+  ],
+  "image": {
+    "src": "/img/dacelo-novaeguineae-1200.webp",
+    "srcset": [
+      "/img/dacelo-novaeguineae-600.webp 600w",
+      "/img/dacelo-novaeguineae-1200.webp 1200w"
+    ],
+    "alt": "Laughing Kookaburra (Dacelo novaeguineae); species reference photograph",
+    "credit": "(c) Emanuele Santarelli, some rights reserved (CC BY-SA), uploaded by Emanuele Santarelli",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/575470703",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Laughing_kookaburra?oldid=1380597995"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q824974"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/2413"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2475648"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-17"
+}

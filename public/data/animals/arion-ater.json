@@ -1,0 +1,223 @@
+{
+  "id": "arion-ater",
+  "commonName": "Black Slug",
+  "scientificName": "Arion ater",
+  "taxonomy": {
+    "class": "Gastropoda",
+    "order": "Stylommatophora",
+    "family": "Arionidae"
+  },
+  "category": "Mollusk",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": null,
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The black slug is omnivorous, and its diet includes fungi, carrion, earthworms, leaves, stems, dead plant material and dung.",
+    "activity": "Nocturnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Netherlands",
+      "United Kingdom",
+      "Sweden",
+      "Germany",
+      "Canada",
+      "United States",
+      "Norway",
+      "Austria",
+      "Denmark",
+      "Spain",
+      "Switzerland",
+      "France",
+      "Portugal",
+      "Australia",
+      "Ireland",
+      "Isle of Man",
+      "Luxembourg",
+      "Poland",
+      "Italy",
+      "Finland",
+      "Ukraine",
+      "Czechia",
+      "Belgium",
+      "Lithuania",
+      "Åland Islands",
+      "Faroe Islands",
+      "Hungary",
+      "Russia",
+      "Romania",
+      "Slovakia",
+      "Iceland",
+      "Colombia",
+      "Andorra",
+      "Croatia",
+      "Serbia",
+      "Latvia",
+      "Slovenia",
+      "Estonia",
+      "Bulgaria",
+      "Kazakhstan",
+      "St. Pierre & Miquelon",
+      "Svalbard & Jan Mayen",
+      "Belarus",
+      "Guernsey",
+      "Jersey",
+      "Kyrgyzstan",
+      "Montenegro",
+      "Mexico",
+      "Philippines"
+    ],
+    "countries": [
+      "NL",
+      "GB",
+      "SE",
+      "DE",
+      "CA",
+      "US",
+      "NO",
+      "AT",
+      "DK",
+      "ES",
+      "CH",
+      "FR",
+      "PT",
+      "AU",
+      "IE",
+      "IM",
+      "LU",
+      "PL",
+      "IT",
+      "FI",
+      "UA",
+      "CZ",
+      "BE",
+      "LT",
+      "AX",
+      "FO",
+      "HU",
+      "RU",
+      "RO",
+      "SK",
+      "IS",
+      "CO",
+      "AD",
+      "HR",
+      "RS",
+      "LV",
+      "SI",
+      "EE",
+      "BG",
+      "KZ",
+      "PM",
+      "SJ",
+      "BY",
+      "GG",
+      "JE",
+      "KG",
+      "ME",
+      "MX",
+      "PH"
+    ],
+    "rangeMapUrl": "/img/arion-ater-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "After mating, the black slug seeks a dark, moist environment such as beneath mosses—occasionally within topsoil—to lay its eggs about 5 mm (0.20 in) in diameter.",
+      "source": "https://en.wikipedia.org/wiki/Arion_ater?oldid=1387319588"
+    },
+    {
+      "text": "The black slug is mainly nocturnal and avoids exposure to sunlight, although in introduced areas, it has been observed to be active all parts of the day and night.",
+      "source": "https://en.wikipedia.org/wiki/Arion_ater?oldid=1387319588"
+    },
+    {
+      "text": "The black slug often feeds upon seedlings, diminishing plants’ reproductive success, but the black slug does not appear to be feeding selectively, endangering one plant species over another.",
+      "source": "https://en.wikipedia.org/wiki/Arion_ater?oldid=1387319588"
+    },
+    {
+      "text": "Hand collecting is most effective at dusk or dawn when slugs feed most actively.",
+      "source": "https://en.wikipedia.org/wiki/Arion_ater?oldid=1387319588"
+    }
+  ],
+  "summary": [
+    "Arion ater, the black slug (also known as black arion, European black slug, or large black slug), is a large terrestrial gastropod mollusk in the family Arionidae, the round back slugs.",
+    "Many land slugs lack external shells, having a vestigial shell. Most slugs retain a remnant of their shell, which is usually internalized, unlike other terrestrial mollusks (such as snails) which have external shells. Without such shells, slugs produce mucus—that may also contain toxins—to deter predators. Terrestrial slugs produce two other forms of mucus that facilitate locomotion and prevent death from drying. Such mollusks are hermaphroditic. Slugs most often function as decomposers but are also often omnivores. Arion ater is one such slug, decomposing organic matter, preying on other organisms, and consuming vegetative matter including agricultural crops. Native to Europe, the black slug is an invasive species in Australia, Canada (British Columbia, Newfoundland, Quebec), and the United States (Pacific Northwest, Alaska)."
+  ],
+  "image": {
+    "src": "/img/arion-ater-1200.webp",
+    "srcset": [
+      "/img/arion-ater-600.webp 600w",
+      "/img/arion-ater-1200.webp 1200w"
+    ],
+    "alt": "Black Slug (Arion ater); species reference photograph",
+    "credit": "(c) Sockrosma, some rights reserved (CC BY), uploaded by Sockrosma",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/338711815",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Arion_ater?oldid=1387319588"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q21113"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/82003"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2294101"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-17"
+}

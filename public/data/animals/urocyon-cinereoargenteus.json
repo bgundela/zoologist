@@ -1,0 +1,151 @@
+{
+  "id": "urocyon-cinereoargenteus",
+  "commonName": "Gray Fox",
+  "scientificName": "Urocyon cinereoargenteus",
+  "taxonomy": {
+    "class": "Mammalia",
+    "order": "Carnivora",
+    "family": "Canidae"
+  },
+  "category": "Mammal",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#382818",
+    "tokens": {
+      "wash": "#f7f6f6",
+      "soft": "#e7e5e3",
+      "line": "#c7c3be",
+      "ink": "#0a0704",
+      "muted": "#1c140c",
+      "deep": "#19120b",
+      "on-deep": "#ebeae8"
+    },
+    "accentDark": "#928980",
+    "dark": {
+      "wash": "#060402",
+      "soft": "#0c0905",
+      "line": "#1f160d",
+      "ink": "#efeeed",
+      "muted": "#c3bfba",
+      "deep": "#140e08",
+      "on-deep": "#efeeed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": null,
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The gray fox (Urocyon cinereoargenteus), or grey fox, is an omnivorous mammal of the family Canidae, widespread throughout North America and Central America.",
+    "activity": "Nocturnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "United States",
+      "Mexico",
+      "Guatemala",
+      "Costa Rica",
+      "Belize",
+      "Canada",
+      "El Salvador",
+      "Colombia",
+      "Honduras",
+      "Nicaragua",
+      "Venezuela",
+      "Panama",
+      "Germany"
+    ],
+    "countries": [
+      "US",
+      "MX",
+      "GT",
+      "CR",
+      "BZ",
+      "CA",
+      "SV",
+      "CO",
+      "HN",
+      "NI",
+      "VE",
+      "PA",
+      "DE"
+    ],
+    "rangeMapUrl": "/img/urocyon-cinereoargenteus-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "The gray fox is primarily nocturnal or crepuscular and makes its den in hollow trees, stumps or appropriated burrows during the day.",
+      "source": "https://en.wikipedia.org/wiki/Gray_fox?oldid=1389074150"
+    },
+    {
+      "text": "Gray foxes often hunt for the same prey as bobcats and coyotes who occupy the same region.",
+      "source": "https://en.wikipedia.org/wiki/Gray_fox?oldid=1389074150"
+    },
+    {
+      "text": "Litter size ranges from 1–7, with a mean of 3.8 young per female.",
+      "source": "https://en.wikipedia.org/wiki/Gray_fox?oldid=1389074150"
+    },
+    {
+      "text": "The gray fox (Urocyon cinereoargenteus), or grey fox, is an omnivorous mammal of the family Canidae, widespread throughout North America and Central America.",
+      "source": "https://en.wikipedia.org/wiki/Gray_fox?oldid=1389074150"
+    }
+  ],
+  "summary": [
+    "The gray fox (Urocyon cinereoargenteus), or grey fox, is an omnivorous mammal of the family Canidae, widespread throughout North America and Central America. This species and its only congener, the diminutive island fox (Urocyon littoralis) of the California Channel Islands, are the only living members of the genus Urocyon, which is considered to be genetically sister to all other living canids. Its species name cinereoargenteus means \"ashen silver\".",
+    "It was once the most common fox in the eastern United States, and though still found there, human advancement and deforestation allowed the red fox to become the predominant fox-like canid. Despite this post-colonial competition, the gray fox has been able to thrive in urban and suburban environments, one of the best examples being southern Florida. The Pacific States and Great Lakes region still have the gray fox as their prevalent fox."
+  ],
+  "image": {
+    "src": "/img/urocyon-cinereoargenteus-1200.webp",
+    "srcset": [
+      "/img/urocyon-cinereoargenteus-600.webp 600w",
+      "/img/urocyon-cinereoargenteus-1200.webp 1200w"
+    ],
+    "alt": "Gray Fox (Urocyon cinereoargenteus); species reference photograph",
+    "credit": "(c) Brian Gratwicke, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/452250669",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Gray_fox?oldid=1389074150"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q215250"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/42076"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2434566"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-17"
+}

@@ -1,0 +1,196 @@
+{
+  "id": "zonotrichia-capensis",
+  "commonName": "Rufous-collared Sparrow",
+  "scientificName": "Zonotrichia capensis",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Passeriformes",
+    "family": "Passerellidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#4b8122",
+    "tokens": {
+      "wash": "#f8faf6",
+      "soft": "#e9f0e4",
+      "line": "#cddcc1",
+      "ink": "#0e1706",
+      "muted": "#264111",
+      "deep": "#21390f",
+      "on-deep": "#edf2e9"
+    },
+    "accentDark": "#9cba85",
+    "dark": {
+      "wash": "#080d03",
+      "soft": "#111c07",
+      "line": "#294713",
+      "ink": "#f1f5ed",
+      "muted": "#c9d9bd",
+      "deep": "#1a2d0c",
+      "on-deep": "#f1f5ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.020350000000000004,
+      "max": 0.020350000000000004
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The rufous-collared sparrow feeds on the ground on seeds, fallen grain, insects and spiders.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Argentina",
+      "Colombia",
+      "Chile",
+      "Brazil",
+      "Costa Rica",
+      "Ecuador",
+      "Peru",
+      "Uruguay",
+      "Guatemala",
+      "Venezuela",
+      "Bolivia",
+      "Panama",
+      "Mexico",
+      "Paraguay",
+      "Curaçao",
+      "Honduras",
+      "El Salvador",
+      "Dominican Republic",
+      "French Guiana",
+      "Aruba",
+      "United States",
+      "Falkland Islands",
+      "Suriname",
+      "Nicaragua",
+      "Guyana",
+      "Netherlands",
+      "Caribbean Netherlands",
+      "Greece",
+      "Antigua & Barbuda",
+      "Belgium",
+      "Dominica",
+      "United Kingdom",
+      "Tanzania",
+      "Unknown Region"
+    ],
+    "countries": [
+      "AR",
+      "CO",
+      "CL",
+      "BR",
+      "CR",
+      "EC",
+      "PE",
+      "UY",
+      "GT",
+      "VE",
+      "BO",
+      "PA",
+      "MX",
+      "PY",
+      "CW",
+      "HN",
+      "SV",
+      "DO",
+      "GF",
+      "AW",
+      "US",
+      "FK",
+      "SR",
+      "NI",
+      "GY",
+      "NL",
+      "BQ",
+      "GR",
+      "AG",
+      "BE",
+      "DM",
+      "GB",
+      "TZ",
+      "ZZ"
+    ],
+    "rangeMapUrl": "/img/zonotrichia-capensis-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Young birds have a duller, indistinct head pattern, with brown stripes and a buff ground colour.",
+      "source": "https://en.wikipedia.org/wiki/Rufous-collared_sparrow?oldid=1369165370"
+    },
+    {
+      "text": "The rufous-collared sparrow feeds on the ground on seeds, fallen grain, insects and spiders.",
+      "source": "https://en.wikipedia.org/wiki/Rufous-collared_sparrow?oldid=1369165370"
+    },
+    {
+      "text": "In the subtropical yungas of north-west Argentina, females begin to build nests around the end of October, when the wet season comes, but by early December most nesting activity has already finished.",
+      "source": "https://en.wikipedia.org/wiki/Rufous-collared_sparrow?oldid=1369165370"
+    },
+    {
+      "text": "The female lays two or three pale greenish-blue eggs with reddish-brown blotches.",
+      "source": "https://en.wikipedia.org/wiki/Rufous-collared_sparrow?oldid=1369165370"
+    }
+  ],
+  "summary": [
+    "The rufous-collared sparrow or Andean sparrow (Zonotrichia capensis) is an American sparrow found in a wide range of habitats, often near humans, from the extreme south-east of Mexico to Tierra del Fuego, and the island of Hispaniola in the Caribbean. It has diverse vocalizations, which have been intensely studied since the 1970s, particularly by Paul Handford and Stephen C. Lougheed (UWO), Fernando Nottebohm (Rockefeller University) and Pablo Luis Tubaro (UBA). Local names for this bird include the Portuguese tico-tico and mariquinha, the Aymara Pichitanka the Spanish copetón (\"tufted\") in Colombia, as well as chingolo and chincol, comemaíz \"corn eater\" in Costa Rica, chincol in Chile and Cigua de Constanza in the Dominican Republic.",
+    "The rufous-collared sparrow is 13.5–15 cm (5+1⁄4–6 in) long and weighs 20–25 g (0.71–0.88 oz). The adult has a stubby grey bill, and a grey head with broad black stripes on the crown sides, and thinner stripes through the eye and below the cheeks. The nape and breast sides are rufous, and the upperparts are black-streaked buff-brown. There are two white wing bars. The throat is white, and the underparts are off-white, becoming brown on the flanks and with a black breast patch."
+  ],
+  "image": {
+    "src": "/img/zonotrichia-capensis-1200.webp",
+    "srcset": [
+      "/img/zonotrichia-capensis-600.webp 600w",
+      "/img/zonotrichia-capensis-1200.webp 1200w"
+    ],
+    "alt": "Rufous-collared Sparrow (Zonotrichia capensis); species reference photograph",
+    "credit": "(c) Esteban Poveda, some rights reserved (CC BY), uploaded by Esteban Poveda",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/112061150",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Rufous-collared_sparrow?oldid=1369165370"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q587505"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/9183"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/5231103"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-17"
+}

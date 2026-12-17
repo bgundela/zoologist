@@ -1,0 +1,190 @@
+{
+  "id": "chroicocephalus-novaehollandiae",
+  "commonName": "Silver Gull",
+  "scientificName": "Chroicocephalus novaehollandiae",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Charadriiformes",
+    "family": "Laridae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.264,
+      "max": 0.313
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The silver gull naturally feeds on worms, fish, insects and crustaceans.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Australia",
+      "New Zealand",
+      "New Caledonia",
+      "United States",
+      "Norfolk Island",
+      "Indonesia",
+      "Papua New Guinea",
+      "South Africa",
+      "Vanuatu",
+      "Argentina",
+      "United Kingdom",
+      "Japan",
+      "Christmas Island",
+      "Norway",
+      "Chile",
+      "Ecuador",
+      "Iraq",
+      "Iceland",
+      "Namibia",
+      "Netherlands",
+      "Peru",
+      "Russia",
+      "Sweden",
+      "Brazil",
+      "China",
+      "France",
+      "Mongolia",
+      "Mozambique",
+      "Nigeria",
+      "Taiwan",
+      "Uruguay"
+    ],
+    "countries": [
+      "AU",
+      "NZ",
+      "NC",
+      "US",
+      "NF",
+      "ID",
+      "PG",
+      "ZA",
+      "VU",
+      "AR",
+      "GB",
+      "JP",
+      "CX",
+      "NO",
+      "CL",
+      "EC",
+      "IQ",
+      "IS",
+      "NA",
+      "NL",
+      "PE",
+      "RU",
+      "SE",
+      "BR",
+      "CN",
+      "FR",
+      "MN",
+      "MZ",
+      "NG",
+      "TW",
+      "UY"
+    ],
+    "rangeMapUrl": "/img/chroicocephalus-novaehollandiae-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "The head, body, and tail of an adult silver gull are white, and the wings are light grey with white-spotted, black tips.",
+      "source": "https://en.wikipedia.org/wiki/Silver_gull?oldid=1389542084"
+    },
+    {
+      "text": "The silver gull has a sharp voice consisting of a variety of calls.",
+      "source": "https://en.wikipedia.org/wiki/Silver_gull?oldid=1389542084"
+    },
+    {
+      "text": "The silver gull naturally feeds on worms, fish, insects and crustaceans.",
+      "source": "https://en.wikipedia.org/wiki/Silver_gull?oldid=1389542084"
+    },
+    {
+      "text": "The nest is located on the ground and consists of seaweed, roots, and plant stems.",
+      "source": "https://en.wikipedia.org/wiki/Silver_gull?oldid=1389542084"
+    }
+  ],
+  "summary": [
+    "The silver gull (Chroicocephalus novaehollandiae) is a gull in Oceania. It is the most common gull of Australia. It has been found throughout the continent, but particularly at or near coastal areas. It is smaller than the Pacific gull (Larus pacificus), which also lives in Australia.",
+    "The silver gull should not be confused with the herring gull, which is called \"silver gull\" in many other languages (scientific name Larus argentatus, German Silbermöwe, French Goéland argenté, Dutch zilvermeeuw), but is a much larger, robust gull with no overlap in range."
+  ],
+  "image": {
+    "src": "/img/chroicocephalus-novaehollandiae-1200.webp",
+    "srcset": [
+      "/img/chroicocephalus-novaehollandiae-600.webp 600w",
+      "/img/chroicocephalus-novaehollandiae-1200.webp 1200w"
+    ],
+    "alt": "Silver Gull (Chroicocephalus novaehollandiae); species reference photograph",
+    "credit": "(c) DiverDave, some rights reserved (CC BY-SA)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/50133568",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Silver_gull?oldid=1389542084"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q782038"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/144507"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/6065811"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-17"
+}
