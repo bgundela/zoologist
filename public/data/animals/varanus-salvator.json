@@ -1,0 +1,184 @@
+{
+  "id": "varanus-salvator",
+  "commonName": "Common Water Monitor",
+  "scientificName": "Varanus salvator",
+  "taxonomy": {
+    "class": "Squamata",
+    "order": "Not well documented",
+    "family": "Varanidae"
+  },
+  "category": "Reptile",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 2.2800000000000002,
+      "max": 2.2800000000000002
+    },
+    "lengthCm": {
+      "min": 54,
+      "max": 54,
+      "note": "Reported length; see source"
+    },
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The Asian water monitor is carnivorous and consumes a wide range of prey.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Singapore",
+      "Thailand",
+      "Malaysia",
+      "Indonesia",
+      "Sri Lanka",
+      "India",
+      "United States",
+      "Brunei",
+      "Vietnam",
+      "Bangladesh",
+      "Myanmar (Burma)",
+      "Philippines",
+      "China",
+      "Cambodia",
+      "Brazil",
+      "Hong Kong SAR China",
+      "Australia",
+      "Laos",
+      "Unknown Region",
+      "Bhutan",
+      "Botswana",
+      "Kenya",
+      "Malawi",
+      "Papua New Guinea",
+      "Senegal",
+      "Zambia"
+    ],
+    "countries": [
+      "SG",
+      "TH",
+      "MY",
+      "ID",
+      "LK",
+      "IN",
+      "US",
+      "BN",
+      "VN",
+      "BD",
+      "MM",
+      "PH",
+      "CN",
+      "KH",
+      "BR",
+      "HK",
+      "AU",
+      "LA",
+      "ZZ",
+      "BT",
+      "BW",
+      "KE",
+      "MW",
+      "PG",
+      "SN",
+      "ZM"
+    ],
+    "rangeMapUrl": "/img/varanus-salvator-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "It is an excellent swimmer and hunts fish, frogs, invertebrates, water birds, and other aquatic and amphibious prey.",
+      "source": "https://en.wikipedia.org/wiki/Asian_water_monitor?oldid=1380283258"
+    },
+    {
+      "text": "The females lay eggs about a month after mating in rotting logs or stumps.",
+      "source": "https://en.wikipedia.org/wiki/Asian_water_monitor?oldid=1380283258"
+    },
+    {
+      "text": "It eats fish, frogs, rodents, birds and their eggs, crabs, molluscs, insects, other lizards and snakes.",
+      "source": "https://en.wikipedia.org/wiki/Asian_water_monitor?oldid=1380283258"
+    },
+    {
+      "text": "They feed on suckermouth catfish in Thailand, which helps manage their booming population since they are not eaten by the human population there.",
+      "source": "https://en.wikipedia.org/wiki/Asian_water_monitor?oldid=1380283258"
+    }
+  ],
+  "summary": [
+    "The Asian water monitor (Varanus salvator) is a large varanid lizard native to South and Southeast Asia. It is widely considered to be the second-largest lizard species, after the Komodo dragon. It is distributed from eastern and northeastern India and Bangladesh, the Andaman and Nicobar Islands, Sri Lanka, through southern China and Hainan Island in the east to Mainland Southeast Asia and the islands of Sumatra, Borneo, Java, Lombok, the Riau Archipelago, and Sulawesi. It is one of the most widespread monitor lizards.",
+    "The Asian water monitor has a natural affinity towards water, inhabiting the surroundings of lakes, rivers, ponds, swamps, and various riparian habitats, including sewers, city parks, and urban waterways. It is an excellent swimmer and hunts fish, frogs, invertebrates, water birds, and other aquatic and amphibious prey."
+  ],
+  "image": {
+    "src": "/img/varanus-salvator-1200.webp",
+    "srcset": [
+      "/img/varanus-salvator-600.webp 600w",
+      "/img/varanus-salvator-1200.webp 1200w"
+    ],
+    "alt": "Common Water Monitor (Varanus salvator); species reference photograph",
+    "credit": "(c) Foo Chuan Wei, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/567255825",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Asian_water_monitor?oldid=1380283258"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q655616"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/114891"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2470685"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-18"
+}
