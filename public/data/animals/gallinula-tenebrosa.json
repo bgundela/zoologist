@@ -1,0 +1,152 @@
+{
+  "id": "gallinula-tenebrosa",
+  "commonName": "Dusky Moorhen",
+  "scientificName": "Gallinula tenebrosa",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Gruiformes",
+    "family": "Rallidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#6b7790",
+    "tokens": {
+      "wash": "#f9fafb",
+      "soft": "#edeff2",
+      "line": "#d6d9e0",
+      "ink": "#13151a",
+      "muted": "#363c48",
+      "deep": "#2f343f",
+      "on-deep": "#f0f1f4"
+    },
+    "accentDark": "#aeb4c2",
+    "dark": {
+      "wash": "#0b0c0e",
+      "soft": "#181a20",
+      "line": "#3b414f",
+      "ink": "#f3f4f6",
+      "muted": "#d3d6de",
+      "deep": "#252a32",
+      "on-deep": "#f3f4f6"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.493,
+      "max": 0.5700000000000001
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Its diet consists of seeds, the tips of shrubs and grasses, algae, fruits, molluscs, and other invertebrates.",
+    "activity": "Diurnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Australia",
+      "Papua New Guinea",
+      "Indonesia",
+      "New Caledonia",
+      "Timor-Leste",
+      "France",
+      "Solomon Islands",
+      "New Zealand",
+      "United Kingdom",
+      "French Guiana",
+      "Greece",
+      "Nigeria"
+    ],
+    "countries": [
+      "AU",
+      "PG",
+      "ID",
+      "NC",
+      "TL",
+      "FR",
+      "SB",
+      "NZ",
+      "GB",
+      "GF",
+      "GR",
+      "NG"
+    ],
+    "rangeMapUrl": "/img/gallinula-tenebrosa-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "During autumn and winter, the colour of the frontal shield grows duller in females and young males.",
+      "source": "https://en.wikipedia.org/wiki/Dusky_moorhen?oldid=1379733916"
+    },
+    {
+      "text": "The chicks are fed mostly on annelid worms and molluscs, with plant matter gradually being given in increasing proportions by the parents as the young mature.",
+      "source": "https://en.wikipedia.org/wiki/Dusky_moorhen?oldid=1379733916"
+    },
+    {
+      "text": "The territorial call is a loud kurk or krik, which may be repeated or run together, sounding like kurruk-uk.",
+      "source": "https://en.wikipedia.org/wiki/Dusky_moorhen?oldid=1379733916"
+    },
+    {
+      "text": "Adults may make a quiet hissing noise when their eggs are disturbed.",
+      "source": "https://en.wikipedia.org/wiki/Dusky_moorhen?oldid=1379733916"
+    }
+  ],
+  "summary": [
+    "The dusky moorhen (Gallinula tenebrosa) is a bird species in the rail family and is one of the eight extant species in the moorhen genus. It occurs in Australia, New Guinea, Borneo and Indonesia. It is often confused with the purple swamphen and the Eurasian coot due to similar appearance and overlapping distributions. They often live alongside birds in the same genus, such as the Tasmanian nativehen and the common moorhen.",
+    "John Gould described the dusky moorhen in 1846 from a skin collected along the Murray River in South Australia. Its species name is derived from the Latin tenebrosa \"dark\". Charles Lucien Bonaparte described Gallinula haematopus in 1856, but this is now a nomen nudum. Gregory Mathews described two subspecies that have been synonymized—magnirostris from Western Australia and subfrontata from New South Wales."
+  ],
+  "image": {
+    "src": "/img/gallinula-tenebrosa-1200.webp",
+    "srcset": [
+      "/img/gallinula-tenebrosa-600.webp 600w",
+      "/img/gallinula-tenebrosa-1200.webp 1200w"
+    ],
+    "alt": "Dusky Moorhen (Gallinula tenebrosa); species reference photograph",
+    "credit": "(c) Andrew Allen, some rights reserved (CC BY), uploaded by Andrew Allen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/48750988",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Dusky_moorhen?oldid=1379733916"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1078223"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/357"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/5228220"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-19"
+}
