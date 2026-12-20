@@ -1,0 +1,282 @@
+{
+  "id": "strix-aluco",
+  "commonName": "Tawny Owl",
+  "scientificName": "Strix aluco",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Strigiformes",
+    "family": "Strigidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#587838",
+    "tokens": {
+      "wash": "#f8faf7",
+      "soft": "#ebefe7",
+      "line": "#d0d9c7",
+      "ink": "#10160a",
+      "muted": "#2c3c1c",
+      "deep": "#273519",
+      "on-deep": "#eef2eb"
+    },
+    "accentDark": "#a3b592",
+    "dark": {
+      "wash": "#090c06",
+      "soft": "#131a0c",
+      "line": "#30421f",
+      "ink": "#f2f4ef",
+      "muted": "#cdd7c3",
+      "deep": "#1f2a14",
+      "on-deep": "#f2f4ef"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.426,
+      "max": 0.524
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Its typical prey are rodents, although in urbanised areas its diet includes a higher proportion of birds.",
+    "activity": "Nocturnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Sweden",
+      "France",
+      "United Kingdom",
+      "Finland",
+      "Denmark",
+      "Norway",
+      "Netherlands",
+      "Belgium",
+      "Spain",
+      "Switzerland",
+      "Germany",
+      "Portugal",
+      "Poland",
+      "Italy",
+      "Estonia",
+      "Austria",
+      "Russia",
+      "Czechia",
+      "Türkiye",
+      "Ukraine",
+      "Slovakia",
+      "Greece",
+      "Bulgaria",
+      "Israel",
+      "Hungary",
+      "Morocco",
+      "Serbia",
+      "Luxembourg",
+      "Romania",
+      "Slovenia",
+      "Lithuania",
+      "Croatia",
+      "Latvia",
+      "Belarus",
+      "India",
+      "Iran",
+      "Georgia",
+      "Algeria",
+      "Andorra",
+      "Liechtenstein",
+      "Armenia",
+      "Lebanon",
+      "Azerbaijan",
+      "Montenegro",
+      "Bosnia & Herzegovina",
+      "Moldova",
+      "Iceland",
+      "North Macedonia",
+      "Albania",
+      "Ireland",
+      "Tunisia",
+      "Svalbard & Jan Mayen",
+      "Uzbekistan",
+      "Gibraltar",
+      "Kyrgyzstan",
+      "Tajikistan",
+      "South Korea",
+      "Kosovo",
+      "Pakistan",
+      "San Marino",
+      "Kazakhstan",
+      "Åland Islands",
+      "Isle of Man",
+      "Jordan",
+      "Iraq",
+      "Taiwan",
+      "China",
+      "Monaco",
+      "United States",
+      "Faroe Islands",
+      "Palestinian Territories",
+      "Côte d’Ivoire",
+      "Western Sahara",
+      "Guernsey",
+      "Greenland",
+      "Jersey",
+      "Malta"
+    ],
+    "countries": [
+      "SE",
+      "FR",
+      "GB",
+      "FI",
+      "DK",
+      "NO",
+      "NL",
+      "BE",
+      "ES",
+      "CH",
+      "DE",
+      "PT",
+      "PL",
+      "IT",
+      "EE",
+      "AT",
+      "RU",
+      "CZ",
+      "TR",
+      "UA",
+      "SK",
+      "GR",
+      "BG",
+      "IL",
+      "HU",
+      "MA",
+      "RS",
+      "LU",
+      "RO",
+      "SI",
+      "LT",
+      "HR",
+      "LV",
+      "BY",
+      "IN",
+      "IR",
+      "GE",
+      "DZ",
+      "AD",
+      "LI",
+      "AM",
+      "LB",
+      "AZ",
+      "ME",
+      "BA",
+      "MD",
+      "IS",
+      "MK",
+      "AL",
+      "IE",
+      "TN",
+      "SJ",
+      "UZ",
+      "GI",
+      "KG",
+      "TJ",
+      "KR",
+      "XK",
+      "PK",
+      "SM",
+      "KZ",
+      "AX",
+      "IM",
+      "JO",
+      "IQ",
+      "TW",
+      "CN",
+      "MC",
+      "US",
+      "FO",
+      "PS",
+      "CI",
+      "EH",
+      "GG",
+      "GL",
+      "JE",
+      "MT"
+    ],
+    "rangeMapUrl": "/img/strix-aluco-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "The tawny owl typically makes its nest in a tree hole where it can protect its eggs and young against potential predators.",
+      "source": "https://en.wikipedia.org/wiki/Tawny_owl?oldid=1390230137"
+    },
+    {
+      "text": "It is able to hunt successfully at night because of its vision, hearing adaptations and ability to fly silently.",
+      "source": "https://en.wikipedia.org/wiki/Tawny_owl?oldid=1390230137"
+    },
+    {
+      "text": "The tawny owl holds a place in human folklore: because it is active at night and has what many humans experience as a haunting call, people have traditionally associated it with bad omens and death.",
+      "source": "https://en.wikipedia.org/wiki/Tawny_owl?oldid=1390230137"
+    },
+    {
+      "text": "As with most owls, its flight is silent because of its feathers' soft, furry upper surfaces and a fringe on the leading edge of the outer primaries.",
+      "source": "https://en.wikipedia.org/wiki/Tawny_owl?oldid=1390230137"
+    }
+  ],
+  "summary": [
+    "The tawny owl (Strix aluco), also called the brown owl, is a stocky, medium-sized owl in the family Strigidae. It is commonly found in woodlands across Europe, as well as western Siberia, and has seven recognized subspecies. The tawny owl's underparts are pale with dark streaks, whilst its upper body may be either brown or grey (in several subspecies, individuals may be of both colours). The tawny owl typically makes its nest in a tree hole where it can protect its eggs and young against potential predators. It is non-migratory and highly territorial: as a result, when young birds grow up and leave the parental nest, if they cannot find a vacant territory to claim as their own, they will often starve.",
+    "The tawny owl is a nocturnal bird of prey. It is able to hunt successfully at night because of its vision, hearing adaptations and ability to fly silently. It usually hunts by dropping suddenly from a perch and seizing its prey, which it swallows whole. Its typical prey are rodents, although in urbanised areas its diet includes a higher proportion of birds. It also sometimes catches smaller owls, and is itself sometimes hunted by the eagle owl and the Eurasian goshawk."
+  ],
+  "image": {
+    "src": "/img/strix-aluco-1200.webp",
+    "srcset": [
+      "/img/strix-aluco-600.webp 600w",
+      "/img/strix-aluco-1200.webp 1200w"
+    ],
+    "alt": "Tawny Owl (Strix aluco); species reference photograph",
+    "credit": "(c) caroline legg, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/451350360",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Tawny_owl?oldid=1390230137"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q25756"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/19898"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/9282206"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-20"
+}
