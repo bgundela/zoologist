@@ -1,0 +1,184 @@
+{
+  "id": "gekko-gecko",
+  "commonName": "Tokay Gecko",
+  "scientificName": "Gekko gecko",
+  "taxonomy": {
+    "class": "Squamata",
+    "order": "Not well documented",
+    "family": "Gekkonidae"
+  },
+  "category": "Reptile",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#783808",
+    "tokens": {
+      "wash": "#faf7f5",
+      "soft": "#efe7e1",
+      "line": "#d9c7ba",
+      "ink": "#160a01",
+      "muted": "#3c1c04",
+      "deep": "#351904",
+      "on-deep": "#f2ebe6"
+    },
+    "accentDark": "#b59277",
+    "dark": {
+      "wash": "#0c0601",
+      "soft": "#1a0c02",
+      "line": "#421f04",
+      "ink": "#f4efeb",
+      "muted": "#d7c3b5",
+      "deep": "#2a1403",
+      "on-deep": "#f4efeb"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.06,
+      "max": 0.06
+    },
+    "lengthCm": {
+      "min": 15.200000000000001,
+      "max": 15.200000000000001,
+      "note": "Reported length; see source"
+    },
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The tokay gecko feeds on insects and small vertebrates.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Indonesia",
+      "Thailand",
+      "Philippines",
+      "United States",
+      "Vietnam",
+      "Cambodia",
+      "China",
+      "Malaysia",
+      "Myanmar (Burma)",
+      "India",
+      "Laos",
+      "Timor-Leste",
+      "Hong Kong SAR China",
+      "Bangladesh",
+      "Martinique",
+      "Singapore",
+      "Taiwan",
+      "Belize",
+      "Australia",
+      "Guadeloupe",
+      "Curaçao",
+      "Germany",
+      "Bhutan",
+      "Sri Lanka",
+      "Nepal",
+      "Réunion"
+    ],
+    "countries": [
+      "ID",
+      "TH",
+      "PH",
+      "US",
+      "VN",
+      "KH",
+      "CN",
+      "MY",
+      "MM",
+      "IN",
+      "LA",
+      "TL",
+      "HK",
+      "BD",
+      "MQ",
+      "SG",
+      "TW",
+      "BZ",
+      "AU",
+      "GP",
+      "CW",
+      "DE",
+      "BT",
+      "LK",
+      "NP",
+      "RE"
+    ],
+    "rangeMapUrl": "/img/gekko-gecko-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "The tokay gecko is a large nocturnal gecko, reaching a total length (including tail) of 25–30 cm (10–12 inches) on average, but some grow as large as 40 cm (16 inches) long.",
+      "source": "https://en.wikipedia.org/wiki/Tokay_gecko?oldid=1388692725"
+    },
+    {
+      "text": "Females lay clutches of one or two hard-shelled eggs and guard them until they hatch.",
+      "source": "https://en.wikipedia.org/wiki/Tokay_gecko?oldid=1388692725"
+    },
+    {
+      "text": "In captivity, they usually feed on springtails, mealworms, cockroaches, crickets, grasshoppers, locusts, and pink mice.",
+      "source": "https://en.wikipedia.org/wiki/Tokay_gecko?oldid=1388692725"
+    },
+    {
+      "text": "The male's mating call, a loud croak, is variously described as sounding like token, gekk-gekk, tuck-too, túc-key, tou-kay or tokay.",
+      "source": "https://en.wikipedia.org/wiki/Tokay_gecko?oldid=1388692725"
+    }
+  ],
+  "summary": [
+    "The tokay gecko (Gekko gecko) is a nocturnal arboreal gecko in the genus Gekko, the true geckos. It is native to Tropical Asia and some Pacific Islands. Tokay geckos reach lengths of 25 to 30 cm (9.8 to 11.8 in), making it the third-largest species of gecko. They are recognizable from their robust body, light blue-gray skin with red or orange spots, and adhesive foot pads that allow them to walk along vertical surfaces, though their sonorous mating calls are often the most obvious sign of their presence.",
+    "The word \"tokay\" () is an onomatopoeia of the sound made by males of this species. It derives from Malay: tokek [tokeʔ] in Batavian Malay, tĕkek [təkeʔ] and gokek [ɡokeʔ] in Peninsular Malay, and gekok [ɡekoʔ] from Java. These names ultimately gave rise to the species' common name in English, the near-tautonymous scientific name, the family name Gekkonidae, and the word \"gecko\". "
+  ],
+  "image": {
+    "src": "/img/gekko-gecko-1200.webp",
+    "srcset": [
+      "/img/gekko-gecko-600.webp 600w",
+      "/img/gekko-gecko-1200.webp 1200w"
+    ],
+    "alt": "Tokay Gecko (Gekko gecko); species reference photograph",
+    "credit": "(c) Bernard DUPONT, some rights reserved (CC BY-SA)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/356069249",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Tokay_gecko?oldid=1388692725"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q331213"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/34615"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2447367"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-22"
+}

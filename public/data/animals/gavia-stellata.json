@@ -1,0 +1,274 @@
+{
+  "id": "gavia-stellata",
+  "commonName": "Red-throated Loon",
+  "scientificName": "Gavia stellata",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Gaviiformes",
+    "family": "Gaviidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 1.477,
+      "max": 1.729
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Like all members of its family, the red-throated loon is primarily a fish-eater, though it sometimes feeds on molluscs, crustaceans, frogs, aquatic invertebrates, insects, fish spawn or even plant material.",
+    "activity": "Diurnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "United States",
+      "Sweden",
+      "Norway",
+      "Denmark",
+      "Canada",
+      "United Kingdom",
+      "Netherlands",
+      "Finland",
+      "Iceland",
+      "France",
+      "Germany",
+      "Estonia",
+      "Belgium",
+      "Svalbard & Jan Mayen",
+      "Ireland",
+      "Spain",
+      "Poland",
+      "Russia",
+      "Italy",
+      "Greenland",
+      "Isle of Man",
+      "Czechia",
+      "Japan",
+      "Mexico",
+      "Austria",
+      "Faroe Islands",
+      "Lithuania",
+      "Portugal",
+      "Switzerland",
+      "South Korea",
+      "Greece",
+      "Croatia",
+      "China",
+      "Ukraine",
+      "Latvia",
+      "Romania",
+      "Bulgaria",
+      "Belarus",
+      "Türkiye",
+      "Hungary",
+      "Serbia",
+      "Åland Islands",
+      "St. Pierre & Miquelon",
+      "Slovakia",
+      "Taiwan",
+      "Slovenia",
+      "Montenegro",
+      "Jersey",
+      "Hong Kong SAR China",
+      "Moldova",
+      "Bosnia & Herzegovina",
+      "Israel",
+      "Georgia",
+      "Azerbaijan",
+      "North Macedonia",
+      "Albania",
+      "Morocco",
+      "Kazakhstan",
+      "Mongolia",
+      "North Korea",
+      "Guernsey",
+      "Luxembourg",
+      "Kosovo",
+      "Namibia",
+      "Cyprus",
+      "India",
+      "Iran",
+      "Malta",
+      "Nigeria",
+      "Nepal",
+      "Pakistan",
+      "Tunisia",
+      "Uzbekistan"
+    ],
+    "countries": [
+      "US",
+      "SE",
+      "NO",
+      "DK",
+      "CA",
+      "GB",
+      "NL",
+      "FI",
+      "IS",
+      "FR",
+      "DE",
+      "EE",
+      "BE",
+      "SJ",
+      "IE",
+      "ES",
+      "PL",
+      "RU",
+      "IT",
+      "GL",
+      "IM",
+      "CZ",
+      "JP",
+      "MX",
+      "AT",
+      "FO",
+      "LT",
+      "PT",
+      "CH",
+      "KR",
+      "GR",
+      "HR",
+      "CN",
+      "UA",
+      "LV",
+      "RO",
+      "BG",
+      "BY",
+      "TR",
+      "HU",
+      "RS",
+      "AX",
+      "PM",
+      "SK",
+      "TW",
+      "SI",
+      "ME",
+      "JE",
+      "HK",
+      "MD",
+      "BA",
+      "IL",
+      "GE",
+      "AZ",
+      "MK",
+      "AL",
+      "MA",
+      "KZ",
+      "MN",
+      "KP",
+      "GG",
+      "LU",
+      "XK",
+      "NA",
+      "CY",
+      "IN",
+      "IR",
+      "MT",
+      "NG",
+      "NP",
+      "PK",
+      "TN",
+      "UZ"
+    ],
+    "rangeMapUrl": "/img/gavia-stellata-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Both members of the pair help to build the nest, incubate the eggs (generally two per clutch), and feed the hatched young.",
+      "source": "https://en.wikipedia.org/wiki/Red-throated_loon?oldid=1389823703"
+    },
+    {
+      "text": "Natural predators—including various gull species, and both red and Arctic foxes, will take eggs and young.",
+      "source": "https://en.wikipedia.org/wiki/Red-throated_loon?oldid=1389823703"
+    },
+    {
+      "text": "When it first emerges from its egg, the young red-throated loon is covered with fine soft down feathers.",
+      "source": "https://en.wikipedia.org/wiki/Red-throated_loon?oldid=1389823703"
+    },
+    {
+      "text": "Its warning call, if disturbed by humans or onshore predators, is a short croaking bark.",
+      "source": "https://en.wikipedia.org/wiki/Red-throated_loon?oldid=1389823703"
+    }
+  ],
+  "summary": [
+    "The red-throated loon (North America) or red-throated diver (Britain and Ireland) (Gavia stellata) is a migratory aquatic bird found in the Northern Hemisphere. The most widely distributed member of the loon or diver family, it breeds primarily in Arctic regions, and it winters in northern coastal waters. Ranging from 55 to 67 centimetres (22 to 26 in) in length, the red-throated loon is the smallest and lightest of the world's loons. In winter, it is a nondescript bird, greyish above, fading to white below. During the breeding season, it acquires the distinctive reddish throat patch, which is the basis for its common name. Fish form the bulk of its diet, though amphibians, invertebrates, and plant material are sometimes eaten as well. A monogamous species, red-throated loons form long-term pair bonds. Both members of the pair help to build the nest, incubate the eggs (generally two per clutch), and feed the hatched young.",
+    "The red-throated loon has a large global population and a significant global range, though some populations are declining. Oil spills, habitat degradation, pollution, and fishing nets are among the major threats this species faces. Natural predators—including various gull species, and both red and Arctic foxes, will take eggs and young. The species is protected by international treaties."
+  ],
+  "image": {
+    "src": "/img/gavia-stellata-1200.webp",
+    "srcset": [
+      "/img/gavia-stellata-600.webp 600w",
+      "/img/gavia-stellata-1200.webp 1200w"
+    ],
+    "alt": "Red-throated Loon (Gavia stellata); species reference photograph",
+    "credit": "(c) Matt Felperin, some rights reserved (CC BY), uploaded by Matt Felperin",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/347053651",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Red-throated_loon?oldid=1389823703"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q26691"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/4627"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2481958"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-22"
+}
