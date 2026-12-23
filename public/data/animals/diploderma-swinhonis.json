@@ -1,0 +1,140 @@
+{
+  "id": "diploderma-swinhonis",
+  "commonName": "Taiwan Japalure",
+  "scientificName": "Diploderma swinhonis",
+  "taxonomy": {
+    "class": "Squamata",
+    "order": "Not well documented",
+    "family": "Agamidae"
+  },
+  "category": "Reptile",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.0114,
+      "max": 0.0114
+    },
+    "lengthCm": {
+      "min": 7.1000000000000005,
+      "max": 7.1000000000000005,
+      "note": "Reported length; see source"
+    },
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Diploderma swinhonis is known to be a sit-and-wait predator that primarily feeds on mobile and clearly visible prey by ambushing them.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": "Trees",
+    "livesInNote": "Arboreal species"
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Taiwan",
+      "Vietnam",
+      "Japan",
+      "Indonesia"
+    ],
+    "countries": [
+      "TW",
+      "VN",
+      "JP",
+      "ID"
+    ],
+    "rangeMapUrl": "/img/diploderma-swinhonis-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Diploderma swinhonis is known to be a sit-and-wait predator that primarily feeds on mobile and clearly visible prey by ambushing them.",
+      "source": "https://en.wikipedia.org/wiki/Diploderma_swinhonis?oldid=1381297570"
+    },
+    {
+      "text": "Spermatogenesis in males occurs around this same time period that females are laying their eggs.",
+      "source": "https://en.wikipedia.org/wiki/Diploderma_swinhonis?oldid=1381297570"
+    },
+    {
+      "text": "Specifically, around 88% of eggs do not survive past the initial incubation period of 30 days.",
+      "source": "https://en.wikipedia.org/wiki/Diploderma_swinhonis?oldid=1381297570"
+    },
+    {
+      "text": "Between two and three females are found within each male's territory, and females primarily dig a nest and guard their eggs, causing them to have comparatively smaller ranges.",
+      "source": "https://en.wikipedia.org/wiki/Diploderma_swinhonis?oldid=1381297570"
+    }
+  ],
+  "summary": [
+    "Diploderma swinhonis, also known commonly as the Taiwan japalure, Swinhoe's japalure, Swinhoe's lizard, and Swinhoe's tree lizard (Chinese: 斯文豪氏攀蜥), is a species of draconid lizard  native to Taiwan. It is also an invasive alien species in Japan, after likely being introduced from Taiwan. A foraging ambush predator, this lizard preys primarily on arthropods and remains at the bottom of forests. The male D. swinhonis is physically distinct from the female, with its body size being much larger and having a yellow stripe.",
+    "Both the specific name, swinhonis, and some of the common names are in honour of English naturalist Robert Swinhoe. In Latin, its generic name, Diploderma, can be broken down into Diplo-, which means \"many\", and derma, which means \"skin\". It is also referred to by the common name japalure, which is an outdated common name used to previously identify lizards of the genus Japalura. The generic name, Japalura, is speculated to have derived from an Indian word."
+  ],
+  "image": {
+    "src": "/img/diploderma-swinhonis-1200.webp",
+    "srcset": [
+      "/img/diploderma-swinhonis-600.webp 600w",
+      "/img/diploderma-swinhonis-1200.webp 1200w"
+    ],
+    "alt": "Taiwan Japalure (Diploderma swinhonis); species reference photograph",
+    "credit": "no rights reserved, uploaded by 葉子",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/90188083",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Diploderma_swinhonis?oldid=1381297570"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q106246699"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/797638"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/11041294"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-23"
+}
