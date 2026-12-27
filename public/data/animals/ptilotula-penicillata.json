@@ -1,0 +1,134 @@
+{
+  "id": "ptilotula-penicillata",
+  "commonName": "White-plumed Honeyeater",
+  "scientificName": "Ptilotula penicillata",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Passeriformes",
+    "family": "Meliphagidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#7f755f",
+    "tokens": {
+      "wash": "#faf9f9",
+      "soft": "#f0eeec",
+      "line": "#dbd8d2",
+      "ink": "#171511",
+      "muted": "#403b30",
+      "deep": "#38332a",
+      "on-deep": "#f2f1ef"
+    },
+    "accentDark": "#b9b3a7",
+    "dark": {
+      "wash": "#0d0c0a",
+      "soft": "#1c1a15",
+      "line": "#464034",
+      "ink": "#f5f4f2",
+      "muted": "#d9d6cf",
+      "deep": "#2c2921",
+      "on-deep": "#f5f4f2"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.0195,
+      "max": 0.0195
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The white-plumed honeyeater's diet consists mainly of nectar, insects and their products (e.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": "Trees",
+    "livesInNote": "Arboreal species"
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Australia",
+      "Greece",
+      "Japan"
+    ],
+    "countries": [
+      "AU",
+      "GR",
+      "JP"
+    ],
+    "rangeMapUrl": "/img/ptilotula-penicillata-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "It is a medium-sized honeyeater with a yellowish head, pale grey-brown plumage below and yellowish-olive feathers on its back.",
+      "source": "https://en.wikipedia.org/wiki/White-plumed_honeyeater?oldid=1387282207"
+    },
+    {
+      "text": "The wings are mostly brown with olive to yellow-olive edges or accents.",
+      "source": "https://en.wikipedia.org/wiki/White-plumed_honeyeater?oldid=1387282207"
+    },
+    {
+      "text": "Insects are sometimes taken on the wing, but probably only provide a protein and mineral source, as a surplus of energy is available in nectar, lerp, and manna.",
+      "source": "https://en.wikipedia.org/wiki/White-plumed_honeyeater?oldid=1387282207"
+    },
+    {
+      "text": "Needing 5-10mL per day, white-plumed honeyeaters were able to feed on 500–1000 berries in a five-hour period in order to obtain both caloric requirements and sufficient water intake.",
+      "source": "https://en.wikipedia.org/wiki/White-plumed_honeyeater?oldid=1387282207"
+    }
+  ],
+  "summary": [
+    "The white-plumed honeyeater (Ptilotula penicillata, formerly Lichenostomus penicillatus) is a medium-sized passerine of the family Meliphagidae (honeyeaters) endemic to mainland Australia. Its key identifying characteristics are a primarily olive-grey body and yellow face, a slightly down-curved bill and its white distal neck-plumes from which it takes its name. White-Plumed Honeyeaters exhibit a preference for woodlands and riparian areas and have a very strong association with River Red Gums. They exhibit a small seasonal migration from ranges to lower areas in winter. Today the species is most commonly seen through Victoria, South Australia and New South Wales, but is also found in regions of Western Australia and the Northern Territory. They are often seen in gardens and backyards with vegetation cover.",
+    "Honeyeaters are most diverse group of passerine birds on continental Australia and the White-plumed honeyeater is one of the most common honeyeaters of urban areas throughout much of Australia."
+  ],
+  "image": {
+    "src": "/img/ptilotula-penicillata-1200.webp",
+    "srcset": [
+      "/img/ptilotula-penicillata-600.webp 600w",
+      "/img/ptilotula-penicillata-1200.webp 1200w"
+    ],
+    "alt": "White-plumed Honeyeater (Ptilotula penicillata); species reference photograph",
+    "credit": "(c) JJ Harrison, some rights reserved (CC BY-SA)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/450560617",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/White-plumed_honeyeater?oldid=1387282207"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q27075261"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/508976"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/7878644"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2026-12-27"
+}
