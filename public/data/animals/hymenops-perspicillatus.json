@@ -1,0 +1,142 @@
+{
+  "id": "hymenops-perspicillatus",
+  "commonName": "Spectacled Tyrant",
+  "scientificName": "Hymenops perspicillatus",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Passeriformes",
+    "family": "Tyrannidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#6b7751",
+    "tokens": {
+      "wash": "#f9faf8",
+      "soft": "#edefea",
+      "line": "#d6d9ce",
+      "ink": "#13150f",
+      "muted": "#363c29",
+      "deep": "#2f3424",
+      "on-deep": "#f0f1ee"
+    },
+    "accentDark": "#aeb49f",
+    "dark": {
+      "wash": "#0b0c08",
+      "soft": "#181a12",
+      "line": "#3b412d",
+      "ink": "#f3f4f1",
+      "muted": "#d3d6cb",
+      "deep": "#252a1c",
+      "on-deep": "#f3f4f1"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.023,
+      "max": 0.023
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The spectacled tyrant feeds on insects and other arthropods.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Argentina",
+      "Chile",
+      "Uruguay",
+      "Brazil",
+      "Paraguay",
+      "Bolivia",
+      "Peru"
+    ],
+    "countries": [
+      "AR",
+      "CL",
+      "UY",
+      "BR",
+      "PY",
+      "BO",
+      "PE"
+    ],
+    "rangeMapUrl": "/img/hymenops-perspicillatus-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "Their wings have rufous flight feathers and buffy edges on the coverts that show as two wing bars.",
+      "source": "https://en.wikipedia.org/wiki/Spectacled_tyrant?oldid=1379927196"
+    },
+    {
+      "text": "The species' nest is an open cup placed on the ground among grass tussocks; it is made mostly from grasses with often feathers or cow hair incorporated.",
+      "source": "https://en.wikipedia.org/wiki/Spectacled_tyrant?oldid=1379927196"
+    },
+    {
+      "text": "During the descent phase of the flight display males make a shrill \"zheeeee\" and their wings produce a buzz.",
+      "source": "https://en.wikipedia.org/wiki/Spectacled_tyrant?oldid=1379927196"
+    },
+    {
+      "text": "The spectacled tyrant (Hymenops perspicillatus) is a species of bird in the family Tyrannidae, the tyrant flycatchers.",
+      "source": "https://en.wikipedia.org/wiki/Spectacled_tyrant?oldid=1379927196"
+    }
+  ],
+  "summary": [
+    "The spectacled tyrant (Hymenops perspicillatus) is a species of bird in the family Tyrannidae, the tyrant flycatchers. It is found in Argentina, Bolivia, Brazil, Chile, Paraguay, Uruguay, and as a vagrant to Peru.",
+    "The spectacled tyrant was formally described in 1789 by the German naturalist Johann Friedrich Gmelin in his revised and expanded edition of Carl Linnaeus's Systema Naturae. He placed it with the wagtails in the genus Motacilla and coined the binomial name Motacilla perspicillata. Gmelin based his description on \"Le clignot ou traquet à lunette\" that had been described in 1778 by the French polymath the Comte de Buffon in his Histoire Naturelle des Oiseaux. The spectacled tyrant is now the only species in genus Hymenops that was introduced in 1828 by the French naturalist René Lesson. The genus name is from Ancient Greek humēn meaning \"skin\" or \"membrane\" and ōps meaning \"eye\". The specific epithet perspicillatus is Modern Latin meaning \"spectacled\". Within the family Tyrannidae the spectacled tyrant  is sister to the genus Knipolegus containing the black tyrants."
+  ],
+  "image": {
+    "src": "/img/hymenops-perspicillatus-1200.webp",
+    "srcset": [
+      "/img/hymenops-perspicillatus-600.webp 600w",
+      "/img/hymenops-perspicillatus-1200.webp 1200w"
+    ],
+    "alt": "Spectacled Tyrant (Hymenops perspicillatus); species reference photograph",
+    "credit": "(c) Lip Kee, some rights reserved (CC BY-SA)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/386914",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Spectacled_tyrant?oldid=1379927196"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1056830"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/17253"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2483857"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2027-01-01"
+}

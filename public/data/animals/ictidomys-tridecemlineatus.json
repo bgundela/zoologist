@@ -1,0 +1,129 @@
+{
+  "id": "ictidomys-tridecemlineatus",
+  "commonName": "Thirteen-lined Ground Squirrel",
+  "scientificName": "Ictidomys tridecemlineatus",
+  "taxonomy": {
+    "class": "Mammalia",
+    "order": "Rodentia",
+    "family": "Sciuridae"
+  },
+  "category": "Mammal",
+  "conservationStatus": {
+    "code": "NE",
+    "label": "Not evaluated"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": null,
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "Its primary diet includes grass, weeds, and seeds; caterpillars, grasshoppers, and crickets; but it may also eat mice and shrews; it will viciously attack and consume cicadas if able to catch them.",
+    "activity": "Diurnal",
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "United States",
+      "Canada"
+    ],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "rangeMapUrl": "/img/ictidomys-tridecemlineatus-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "It enters its nest in October (some adults retire much earlier), rolls into a stiff ball, and decreases its respiration from between 100 and 200 breaths per minute to one breath about every five minutes.",
+      "source": "https://en.wikipedia.org/wiki/Thirteen-lined_ground_squirrel?oldid=1391125826"
+    },
+    {
+      "text": "The burrow may be 15 to 20 feet (4.6 to 6.1 metres) long, with several side passages.",
+      "source": "https://en.wikipedia.org/wiki/Thirteen-lined_ground_squirrel?oldid=1391125826"
+    },
+    {
+      "text": "It is well known for standing upright to survey its domain, diving down into its burrow when it senses danger, then sometimes poking out its nose and giving a bird-like trill.",
+      "source": "https://en.wikipedia.org/wiki/Thirteen-lined_ground_squirrel?oldid=1391125826"
+    },
+    {
+      "text": "It is brownish, with 13 alternating brown and whitish longitudinal lines (sometimes partially broken into spots) on its back and sides, creating rows of whitish spots within dark lines.",
+      "source": "https://en.wikipedia.org/wiki/Thirteen-lined_ground_squirrel?oldid=1391125826"
+    }
+  ],
+  "summary": [
+    "The thirteen-lined ground squirrel (Ictidomys tridecemlineatus), also known as the striped gopher, leopard ground squirrel, and squinny (formerly known as the leopard-spermophile in the age of Audubon), is a species of hibernating ground squirrel that is widely distributed over grasslands and prairies of North America.",
+    "It is brownish, with 13 alternating brown and whitish longitudinal lines (sometimes partially broken into spots) on its back and sides, creating rows of whitish spots within dark lines."
+  ],
+  "image": {
+    "src": "/img/ictidomys-tridecemlineatus-1200.webp",
+    "srcset": [
+      "/img/ictidomys-tridecemlineatus-600.webp 600w",
+      "/img/ictidomys-tridecemlineatus-1200.webp 1200w"
+    ],
+    "alt": "Thirteen-lined Ground Squirrel (Ictidomys tridecemlineatus); species reference photograph",
+    "credit": "(c) Curtis Meyers, some rights reserved (CC BY-SA)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/358909017",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Thirteen-lined_ground_squirrel?oldid=1391125826"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q960501"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/179988"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/7994322"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2027-01-01"
+}

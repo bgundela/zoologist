@@ -1,0 +1,130 @@
+{
+  "id": "nestor-meridionalis",
+  "commonName": "New Zealand Kaka",
+  "scientificName": "Nestor meridionalis",
+  "taxonomy": {
+    "class": "Aves",
+    "order": "Psittaciformes",
+    "family": "Psittacidae"
+  },
+  "category": "Bird",
+  "conservationStatus": {
+    "code": "VU",
+    "label": "Vulnerable"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": {
+      "min": 0.4,
+      "max": 0.458
+    },
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "It has a brush tongue with which it uses to feeds on nectar, and it uses its strong beak to dig out the grubs of the huhu beetle and to remove bark to feed on sap.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": null,
+    "livesInNote": ""
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "New Zealand"
+    ],
+    "countries": [
+      "NZ"
+    ],
+    "rangeMapUrl": "/img/nestor-meridionalis-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "The neck and abdomen are more reddish, while the wings are more brownish.",
+      "source": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81?oldid=1393669228"
+    },
+    {
+      "text": "They are partially nocturnal, and are highly active at dawn and dusk and can sometimes be heard calling loudly.",
+      "source": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81?oldid=1393669228"
+    },
+    {
+      "text": "They lay eggs any time between September (late winter) and March (summer).",
+      "source": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81?oldid=1393669228"
+    },
+    {
+      "text": "However, outside of this, kākā are not highly territorial, with nests sometimes being as close as 30m apart during the breeding season.",
+      "source": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81?oldid=1393669228"
+    }
+  ],
+  "summary": [
+    "The New Zealand kākā (Nestor meridionalis) is a large species of parrot of the family Strigopidae found in native forests of New Zealand. The species is often known by the abbreviated name kākā, although it shares this name with the Norfolk kākā and Chatham kākā, both recently extinct. Two subspecies of New Zealand kākā are recognised. It is endangered and has disappeared from much of its former range, though the re-introduction of North Island kākā at Zealandia in Wellington has led to an increasing population of the birds across the city.",
+    "The New Zealand kākā was formally described in 1788 by the German naturalist Johann Friedrich Gmelin in his revised and expanded edition of Carl Linnaeus's Systema Naturae. He placed it with the parrots in the genus Psittacus and coined the binomial name Psittacus meridionalis. The specific epithet meridionalis is Latin meaning \"southern\". Gmelin based his description on the \"Southern brown parrot\" from New Zealand that had been described in 1781 by the English ornithologist John Latham in his book A General Synopsis of Birds. Latham had examined a preserved specimen in the Leverian Museum in London. The New Zealand kākā is now placed in the genus Nestor that was introduced in 1830 by René Lesson."
+  ],
+  "image": {
+    "src": "/img/nestor-meridionalis-1200.webp",
+    "srcset": [
+      "/img/nestor-meridionalis-600.webp 600w",
+      "/img/nestor-meridionalis-1200.webp 1200w"
+    ],
+    "alt": "New Zealand Kaka (Nestor meridionalis); species reference photograph",
+    "credit": "(c) Shaun Lee, some rights reserved (CC BY), uploaded by Shaun Lee",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/7022252",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81?oldid=1393669228"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q626289"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/18943"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2479594"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2027-01-01"
+}

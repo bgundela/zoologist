@@ -1,0 +1,157 @@
+{
+  "id": "ahaetulla-prasina",
+  "commonName": "Oriental Whipsnake",
+  "scientificName": "Ahaetulla prasina",
+  "taxonomy": {
+    "class": "Squamata",
+    "order": "Not well documented",
+    "family": "Colubridae"
+  },
+  "category": "Reptile",
+  "conservationStatus": {
+    "code": "LC",
+    "label": "Least concern"
+  },
+  "theme": {
+    "accent": "#8b501f",
+    "tokens": {
+      "wash": "#faf8f6",
+      "soft": "#f1eae4",
+      "line": "#dfcec0",
+      "ink": "#190e06",
+      "muted": "#462810",
+      "deep": "#3d230e",
+      "on-deep": "#f3eee9"
+    },
+    "accentDark": "#bf9f84",
+    "dark": {
+      "wash": "#0e0803",
+      "soft": "#1f1207",
+      "line": "#4c2c11",
+      "ink": "#f6f1ed",
+      "muted": "#dccbbc",
+      "deep": "#311c0b",
+      "on-deep": "#f6f1ed"
+    },
+    "source": "photo-dominant"
+  },
+  "stats": {
+    "weightKg": null,
+    "lengthCm": null,
+    "lifespanYrs": {
+      "wild": null,
+      "captivity": null
+    },
+    "diet": "See diet below",
+    "dietNote": "The Asian vine snake feeds on small reptiles and amphibians, particularly lizards and tree frogs.",
+    "activity": null,
+    "activityNote": "Described in the source article",
+    "livesIn": "Trees",
+    "livesInNote": "Arboreal species"
+  },
+  "habitat": {
+    "types": [
+      "See source article for habitat details"
+    ],
+    "ecosystemRole": "Not well documented",
+    "regions": [
+      "Singapore",
+      "Indonesia",
+      "Thailand",
+      "Malaysia",
+      "Philippines",
+      "China",
+      "Vietnam",
+      "Myanmar (Burma)",
+      "Cambodia",
+      "India",
+      "Laos",
+      "Brunei",
+      "Bangladesh",
+      "Macao SAR China",
+      "United States",
+      "Congo - Kinshasa"
+    ],
+    "countries": [
+      "SG",
+      "ID",
+      "TH",
+      "MY",
+      "PH",
+      "CN",
+      "VN",
+      "MM",
+      "KH",
+      "IN",
+      "LA",
+      "BN",
+      "BD",
+      "MO",
+      "US",
+      "CD"
+    ],
+    "rangeMapUrl": "/img/ahaetulla-prasina-range.webp",
+    "mapNote": "GBIF recorded occurrences, world view (north up). Records show observations, not the complete native range. GBIF contributors; see source for dataset licenses. Basemap © OpenStreetMap contributors / OpenMapTiles; Natural Earth.",
+    "threats": "See conservation information in the sources."
+  },
+  "funFacts": [
+    {
+      "text": "The Asian vine snake feeds on small reptiles and amphibians, particularly lizards and tree frogs.",
+      "source": "https://en.wikipedia.org/wiki/Ahaetulla_prasina?oldid=1388043755"
+    },
+    {
+      "text": "Ahaetulla prasina is an arboreal, moderately venomous species of opisthoglyphous vine snake in the family Colubridae, found in Southern and Southeast Asia.",
+      "source": "https://en.wikipedia.org/wiki/Ahaetulla_prasina?oldid=1388043755"
+    },
+    {
+      "text": "This snake has a wide distribution in Asia, where it occurs in Bangladesh, Bhutan, Brunei, Burma, Cambodia, China, India, Indonesia, Laos, Malaysia, Philippines, Singapore, Thailand, and Vietnam.",
+      "source": "https://en.wikipedia.org/wiki/Ahaetulla_prasina?oldid=1388043755"
+    },
+    {
+      "text": "The body form is extremely slender with a long, pointed, projecting snout that is rather more than twice as long as the eye.",
+      "source": "https://en.wikipedia.org/wiki/Ahaetulla_prasina?oldid=1388043755"
+    }
+  ],
+  "summary": [
+    "Ahaetulla prasina is an arboreal, moderately venomous species of opisthoglyphous vine snake in the family Colubridae, found in Southern and Southeast Asia. Its common names include the Asian vine snake, Boie's whip snake, Gunther's whip snake, and the Oriental whip snake (Tagalog: puno ng ubas ahas; Thai: งูเขียวหัวจิ้งจก; Indonesian: ular anggur).",
+    "It belongs to the genus Ahaetulla, one of five genera within the subfamily Ahaetuliinae. Recent studies have found it to be paraphyletic and in need of taxonomic revision, as shown in the cladogram below:"
+  ],
+  "image": {
+    "src": "/img/ahaetulla-prasina-1200.webp",
+    "srcset": [
+      "/img/ahaetulla-prasina-600.webp 600w",
+      "/img/ahaetulla-prasina-1200.webp 1200w"
+    ],
+    "alt": "Oriental Whipsnake (Ahaetulla prasina); species reference photograph",
+    "credit": "(c) Mark Bolnik, some rights reserved (CC BY)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://www.inaturalist.org/photos/166106425",
+    "changes": "Resized and converted to WebP"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia (CC BY-SA 4.0)",
+      "url": "https://en.wikipedia.org/wiki/Ahaetulla_prasina?oldid=1388043755"
+    },
+    {
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1551982"
+    },
+    {
+      "label": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/30187"
+    },
+    {
+      "label": "GBIF & dataset credits",
+      "url": "https://www.gbif.org/species/2453368"
+    },
+    {
+      "label": "Map attribution",
+      "url": "https://tile.gbif.org/ui/"
+    }
+  ],
+  "textLicense": "Extracts from Wikipedia, CC BY-SA 4.0. Formatting and selection edited. https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewed": false,
+  "updatedAt": "2027-01-01"
+}
